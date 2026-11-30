@@ -485,8 +485,8 @@
 "habit": 0.0
 },
 "com.emojikeyboard.themes.font.sticker": {
-"date": "2026-11-23",
-"n": 57,
+"date": "2026-11-30",
+"n": 72,
 "habit": 0.0
 },
 "com.emojimaker.emoji.sticker.mix": {
@@ -740,7 +740,7 @@
 "habit": 0.1
 },
 "com.kayac.ball_run": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 200,
 "habit": 0.005
 },
@@ -1015,8 +1015,8 @@
 "habit": 0.0
 },
 "com.protechtools.gpstracker": {
-"date": "2026-11-19",
-"n": 116,
+"date": "2026-11-30",
+"n": 120,
 "habit": 0.0
 },
 "com.purrsy.sticker.maker": {
@@ -1940,9 +1940,9 @@
 "habit": 0.005
 },
 "com.rocks.music.videoplayer": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 200,
-"habit": 0.065
+"habit": 0.06
 },
 "com.scaleup.chatai": {
 "date": "2026-11-13",
@@ -2090,9 +2090,9 @@
 "habit": 0.02
 },
 "com.freevpnplanet": {
-"date": "2026-11-21",
+"date": "2026-11-30",
 "n": 200,
-"habit": 0.03
+"habit": 0.04
 },
 "com.google.android.apps.docs.editors.docs": {
 "date": "2026-11-26",
@@ -2115,9 +2115,9 @@
 "habit": 0.0
 },
 "com.pianokeyboard.learnpiano.playmusic.instrument": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 200,
-"habit": 0.03
+"habit": 0.02
 },
 "com.primeopinion.appname": {
 "date": "2026-11-22",
@@ -2200,7 +2200,7 @@
 "habit": 0.0
 },
 "com.outfit7.mytalkingangelafree": {
-"date": "2026-11-22",
+"date": "2026-11-30",
 "n": 200,
 "habit": 0.045
 },
@@ -2245,7 +2245,7 @@
 "habit": 0.03
 },
 "albums.gallery.photo.folder.picasa.app.web.gallery": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 200,
 "habit": 0.015
 },
@@ -2370,7 +2370,7 @@
 "habit": 0.0
 },
 "com.princess.coloringdodo": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 58,
 "habit": 0.0
 },
@@ -2450,7 +2450,7 @@
 "habit": 0.0
 },
 "com.tarottum.tarot": {
-"date": "2026-11-18",
+"date": "2026-11-30",
 "n": 200,
 "habit": 0.045
 },
@@ -2605,7 +2605,7 @@
 "habit": 0.0145
 },
 "audio.equalizer.volume.booster": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 200,
 "habit": 0.015
 },
@@ -2620,9 +2620,9 @@
 "habit": 0.025
 },
 "com.google.android.apps.docs.editors.sheets": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 200,
-"habit": 0.06
+"habit": 0.055
 },
 "com.gps.position.number.tracker": {
 "date": "2026-11-09",
@@ -2735,7 +2735,7 @@
 "habit": 0.0
 },
 "com.real.taser.prank.stun.gun": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 8,
 "habit": 0.0
 },
@@ -2885,8 +2885,8 @@
 "habit": 0.0097
 },
 "com.artmate.draw.together.lessons.battle": {
-"date": "2026-11-23",
-"n": 49,
+"date": "2026-11-30",
+"n": 78,
 "habit": 0.0
 },
 "com.everydoggy.android": {
@@ -3065,7 +3065,7 @@
 "habit": 0.02
 },
 "com.asianmobile.aivideogenerator": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 200,
 "habit": 0.015
 },
@@ -3080,28 +3080,28 @@
 "habit": 0.0
 },
 "com.coloring.artwork.fillcolor.photo": {
-"date": "2026-11-23",
+"date": "2026-11-30",
 "n": 14,
 "habit": 0.0
 },
 "com.fp.helpmeplease.trickystories": {
-"date": "2026-11-23",
-"n": 188,
+"date": "2026-11-30",
+"n": 190,
 "habit": 0.0
 },
 "com.mini1derworld.haircut.madness": {
-"date": "2026-11-23",
-"n": 5,
+"date": "2026-11-30",
+"n": 25,
 "habit": 0.0
 },
 "com.tarot.deck.spread.wisdom.destiny.app": {
-"date": "2026-11-23",
-"n": 2,
+"date": "2026-11-30",
+"n": 8,
 "habit": 0.0
 },
 "com.volumebooster.sound.loud.booster": {
-"date": "2026-11-23",
-"n": 46,
+"date": "2026-11-30",
+"n": 54,
 "habit": 0.0
 },
 "com.wispr.flowapp": {
@@ -3110,8 +3110,8 @@
 "habit": 0.045
 },
 "lockscreens.zipper.customize.wallpaper.personalize.free": {
-"date": "2026-11-23",
-"n": 109,
+"date": "2026-11-30",
+"n": 112,
 "habit": 0.0
 },
 "busflow.traffic.puzzle": {
@@ -3272,6 +3272,31 @@
 "com.tie.imagerator": {
 "date": "2026-11-29",
 "n": 124,
+"habit": 0.0
+},
+"ai.bohemian.multipolls": {
+"date": "2026-11-30",
+"n": 200,
+"habit": 0.06
+},
+"com.Aesthetic.Wallpaper.High.Definition.Apps": {
+"date": "2026-11-30",
+"n": 200,
+"habit": 0.02
+},
+"com.joybar.emojibattery.emojiwidget.statusbar": {
+"date": "2026-11-30",
+"n": 0,
+"habit": null
+},
+"com.sticker.vibe.diy.trend.maker.studio": {
+"date": "2026-11-30",
+"n": 33,
+"habit": 0.0303
+},
+"pro.ttstickers.app": {
+"date": "2026-11-30",
+"n": 12,
 "habit": 0.0
 }
 }
