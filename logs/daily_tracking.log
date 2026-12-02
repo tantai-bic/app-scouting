@@ -17420,3 +17420,251 @@ OK — tab 'Dashboard Category': 17 nhóm (9 có lịch sử), 65 kỳ — https
 2026-12-01 17:10:25 tổng thời gian: 1.9 phút
 2026-12-01 17:10:25 === xong ===
 
+2026-12-02 22:30:59 === bắt đầu daily_tracking ===
+2026-12-02 22:30:59 [env] host=runnervm3lb7s os=Linux-7.0.0-1020-azure-x86_64-with-glibc2.43 python=3.14.10
+2026-12-02 22:30:59 [env] utc_now=2026-12-02 22:30:59 TODAY(local)=2026-12-02
+2026-12-02 22:30:59 [env] github event=schedule run_id=46985708285 attempt=1 sha=90f1151
+2026-12-02 22:30:59 [env] token.json: account=? expiry=2026-09-18T04:54:04Z có refresh_token=True
+2026-12-02 22:30:59 --- Widget / Control Panel ---
+2026-12-02 22:30:59 Widget / Control Panel: 60 pkg cần theo dõi
+2026-12-02 22:30:59   [installs] com.dongbasiki.easycontrol.controlpanel.os (0.3s): 2297057 -> 2298329 verdict PASS -> PASS
+2026-12-02 22:30:59   [installs] easycontrol.controlcenter.controlpanel.simple (0.2s): 15272098 -> 15291095 verdict FAIL:too-old -> FAIL:too-old
+2026-12-02 22:30:59   [installs] com.control.widget.custom.panel.wallpaper.pack (0.1s): 12051508 -> 12064089 verdict PASS -> PASS
+2026-12-02 22:30:59   [installs] com.ivilamobie.controlcenter.handy (0.1s): 137885 -> 138523 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:03   [installs] com.stormvortex.theme.control.panel (3.1s): 24079 -> 24101 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:03   [installs] leva.controlcenterios.notificationcenter (0.2s): 1846825 -> 1848405 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:03   [installs] easypanel.controlpanel.controlwidget.theme.easycontrol (0.2s): 785928 -> 789488 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:03   [installs] com.ioscontrol.themed.control.center.smart (0.2s): 29538889 -> 29549515 verdict PASS -> PASS
+2026-12-02 22:31:03   [installs] os.control.center.status.navigation (0.3s): 306796 -> 307439 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:04   [installs] control.center.ioscontrol.micontrol.controlcenter (0.2s): 100072 -> 100087 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:04   [installs] com.widgets.themed.control.center (0.2s): 164771 -> 164805 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:04   [installs] lỗi scrape widget.themes.icon.controller.app (0.1s): App not found(404). — giữ số cũ
+2026-12-02 22:31:04   [installs] com.tools.controlcenter.max.tool.easy (0.1s): 446456 -> 446681 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:04   [installs] com.icontrol.easy.widgets.themes (0.2s): 45800505 -> 45861285 verdict PASS -> PASS
+2026-12-02 22:31:04   [installs] com.zenpanel.control.widget.theme (0.1s): 214957 -> 215004 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:04   [installs] com.control.widget.theme.panel (0.2s): 122500 -> 123460 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:05   [installs] com.wico.control.panel.theme.custom.center.setting (0.2s): 389819 -> 389822 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:06   [installs] com.quickios.controlcenter (1.4s): 263844 -> 264133 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:06   [installs] lỗi scrape com.control.center.ios.tool (0.2s): App not found(404). — giữ số cũ
+2026-12-02 22:31:06   [installs] com.mahmoudzadah.glassifywidgets (0.2s): 1389868 -> 1389868 verdict PASS -> PASS
+2026-12-02 22:31:07   [installs] ac.themes.wallpapers.widgets (0.2s): 2379379 -> 2391208 verdict PASS -> PASS
+2026-12-02 22:31:07   [installs] com.icons.widgets.control.center.pink.black.themely (0.2s): 14634053 -> 14654963 verdict PASS -> PASS
+2026-12-02 22:31:07   [installs] com.flyer.theme (0.1s): 2730433 -> 2732757 verdict PASS -> PASS
+2026-12-02 22:31:07   [installs] com.themix.theme.widget.control (0.1s): 1670217 -> 1672512 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:07   [installs] com.widget.icon.theme (0.2s): 20922263 -> 20948139 verdict PASS -> PASS
+2026-12-02 22:31:08   [installs] com.themeflow.widgets.themes.appicon.wallpaper (1.1s): 1007872 -> 1007872 verdict PASS -> PASS
+2026-12-02 22:31:09   [installs] com.dt.control.widgets.themes.panel (0.5s): 29585 -> 29624 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:09   [installs] com.themed.widget.control.custom.panel.wallpaper (0.2s): 4166 -> 4169 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:09   [installs] com.lumi.control.center.widget.themes (0.2s): 152 -> 154 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:09   [installs] com.lutech.control.widget (0.1s): 203912 -> 203931 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:10   [installs] com.center.control.quick.settings.panel (0.5s): 555025 -> 555089 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:10   [installs] com.controlo.easy.controlcenter.widget.theme (0.2s): 418304 -> 423947 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:10   [installs] com.widget.cute.theme.diy.icon.kawaii.wallpaper.aesthetic.custom.homescreen (0.2s): 24220 -> 24253 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:10   [installs] lỗi scrape com.nsapps.controlpanel (0.2s): App not found(404). — giữ số cũ
+2026-12-02 22:31:10   [installs] lỗi scrape com.widgetvibes.iwidgy (0.1s): App not found(404). — giữ số cũ
+2026-12-02 22:31:11   [installs] com.glassywidgets.app (0.2s): 189751 -> 190757 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:11   [installs] com.jndapp.minimal.widgets (0.1s): 823041 -> 826964 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:11   [installs] com.asianmobile.launcheros (0.2s): 11429904 -> 11436094 verdict PASS -> PASS
+2026-12-02 22:31:14   [installs] com.widget.aestheticwidgets (3.5s): 84803 -> 85056 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:15   [installs] studio.widgets.android (0.2s): 116691 -> 117066 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:15   [installs] com.ios.lockscreen.liquid (0.2s): 4441788 -> 4476717 verdict PASS -> PASS
+2026-12-02 22:31:15   [installs] com.themebox.icons.widgets (0.2s): 13186689 -> 13193878 verdict PASS -> PASS
+2026-12-02 22:31:15   [installs] com.iconchanger.themes.widget.controlcenter (0.2s): 1051275 -> 1219960 verdict FAIL:dl/day<5k -> PASS
+2026-12-02 22:31:15   [installs] themepack.widgets.icons.wallpaper.theme.customize.aesthetic (0.1s): 266305 -> 270840 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:15   [installs] com.themes.lab.diy.widget.icon.changer (0.2s): 803024 -> 804660 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:16   [installs] com.themeshub.widgets.iconchanger (0.2s): 894527 -> 897092 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:16   [installs] com.cdt.themebox.themeiconwidget (0.1s): 5847687 -> 5852136 verdict PASS -> PASS
+2026-12-02 22:31:16   [installs] com.controlapp.custompanel.app (0.2s): 561990 -> 562076 verdict PASS -> FAIL:dl/day<5k
+2026-12-02 22:31:16   [installs] com.temporal.android16.control.center (0.1s): 49576 -> 49677 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:16   [installs] com.control.center.ioscontrol (0.2s): 7750915 -> 7751017 verdict FAIL:too-old -> FAIL:too-old
+2026-12-02 22:31:17   [installs] lỗi scrape com.bigsoft.controlpanel.controlcenter (0.9s): App not found(404). — giữ số cũ
+2026-12-02 22:31:17   [installs] com.controlpanel.icons.widgets.panels (0.2s): 5005 -> 5012 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:18   [installs] lỗi scrape com.nexify.controlcenter.quicksettings (0.2s): App not found(404). — giữ số cũ
+2026-12-02 22:31:18   [installs] com.panelcontrol.contolcenter (0.1s): 2362 -> 2573 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:18   [installs] lỗi scrape com.dynamic.island.dynamicisland.app (0.2s): App not found(404). — giữ số cũ
+2026-12-02 22:31:18   [installs] tr.com.eywin.dynamic.island.notch (0.2s): 1698392 -> 1719570 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:18   [installs] lỗi scrape com.dynamic.island.dynamicisland.notch (0.2s): App not found(404). — giữ số cũ
+2026-12-02 22:31:18   [installs] com.cute.emoji.battery.icon.widget.customize.emojisticker.statusbar (0.1s): 16136168 -> 16136168 verdict PASS -> PASS
+2026-12-02 22:31:20   [installs] com.photo.widget (2.0s): 47789 -> 48240 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:21   [installs] com.hexatech.pixwidget (0.1s): 2110 -> 2111 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:21   [installs] tổng: 60 pkg, 8 lỗi, 49 đổi số, 22s
+2026-12-02 22:31:21 Widget / Control Panel: dream100.py rc=0 (0.1s) -> Dream100.md: 16 PASS, 192 loại
+Dream100.csv: +19 dòng (ngày 2026-12-02)
+2026-12-02 22:31:21 --- Keyboard Theme ---
+2026-12-02 22:31:21 Keyboard Theme: 41 pkg cần theo dõi
+2026-12-02 22:31:21   [installs] app.emoji.keyboard (0.2s): 45997 -> 46757 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:21   [installs] com.akmobile.ledkeyboard.flash (0.2s): 1212900 -> 1214287 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:21   [installs] com.appqubit.ledkeyboard (0.2s): 1881 -> 1888 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:21   [installs] com.artkeyboard.aikeyboard.fonts.keyboard (0.1s): 3379751 -> 3381963 verdict PASS -> PASS
+2026-12-02 22:31:22   [installs] com.asianmobile.emojikeyboard (0.2s): 475322 -> 478332 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:22   [installs] com.asianmobile.fontskeyboard (0.2s): 24907519 -> 24922947 verdict PASS -> PASS
+2026-12-02 22:31:22   [installs] com.aurax.neonledkeyboard.xboard.theme (0.2s): 149844 -> 150779 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:22   [installs] com.cem.cute.cat.keyboard (0.2s): 2002589 -> 2002619 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:22   [installs] com.cem.keyboard.designer.custom.theme (0.2s): 447928 -> 447944 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:23   [installs] com.cute.bear.super.theme.input.app (0.2s): 85397 -> 85687 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:23   [installs] com.cute.bow.cat.super.theme.input.app (0.3s): 202816 -> 207589 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:23   [installs] com.diy.rgb.led.mechanical.keyboard.custom.keyboard.game.keyboard (0.3s): 4589490 -> 4622516 verdict PASS -> PASS
+2026-12-02 22:31:23   [installs] com.dtp.themes.wallpaper.widget.keyboard (0.2s): 331929 -> 332118 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:24   [installs] com.emoji.cutekeyboard.themes.fontkeyboard (0.2s): 5104595 -> 5133846 verdict PASS -> PASS
+2026-12-02 22:31:24   [installs] com.emoji.keyboard.fonts.theme (0.1s): 464052 -> 464399 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:24   [installs] com.emoji.keyboard.soundtheme (0.2s): 3570028 -> 3582251 verdict PASS -> PASS
+2026-12-02 22:31:24   [installs] com.emoji.keyboard.stylish.fonts (0.1s): 1056317 -> 1059328 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:24   [installs] com.fontskeyboard.maker.theme (0.2s): 6746129 -> 6776951 verdict PASS -> PASS
+2026-12-02 22:31:45   [installs] com.grownapp.myfontskeyboard (21.1s): 7365846 -> 7373818 verdict PASS -> PASS
+2026-12-02 22:31:46   [installs] com.gsmobile.ledkeyboard (0.3s): 1820156 -> 1821184 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:46   [installs] com.highsecure.ledkeyboard (0.2s): 6116095 -> 6160491 verdict PASS -> PASS
+2026-12-02 22:31:46   [installs] com.ikeyboard.theme.pink.aura.love.theme (0.1s): 2649570 -> 2670500 verdict PASS -> PASS
+2026-12-02 22:31:46   [installs] com.ikeyboard.theme.sticker.emoji.memes.maker (0.1s): 9501335 -> 9515749 verdict PASS -> PASS
+2026-12-02 22:31:46   [installs] com.jkleo.mechanical.keyboard.themes.switchkey (0.2s): 4531 -> 4550 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:46   [installs] com.keyboard.theme.fontboard.mask.stylish (0.1s): 5761106 -> 5762530 verdict PASS -> PASS
+2026-12-02 22:31:46   [installs] com.keyza.keyboard.themes (0.1s): 11816 -> 11826 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:47   [installs] com.led.keyboard.emoji.fonts.aesthetic (0.2s): 51142 -> 51148 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:47   [installs] com.mechanical.keyboard.rgb.led (0.1s): 825 -> 837 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:47   [installs] com.mediatech.ledkeyboardtheme (0.2s): 10122 -> 10135 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:47   [installs] com.mtk.themekeyboardanime (0.2s): 8803 -> 8912 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:47   [installs] com.nexa.neon.emoji.keyboard.soundtheme (0.1s): 1037728 -> 1047916 verdict PASS -> PASS
+2026-12-02 22:31:47   [installs] com.photokeyboard.aifontkeyboard (0.2s): 30186 -> 30329 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:48   [installs] com.purple.cherry.super.theme.input.app (0.1s): 1544202 -> 1562351 verdict PASS -> PASS
+2026-12-02 22:31:48   [installs] com.sd.custom.keyboard.stylish.emoji.font (0.2s): 291758 -> 293536 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:48   [installs] com.smartkeyboard.emojikeyboard.fontskeyboard.multilingual.keyboard (0.2s): 17712 -> 17725 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:48   [installs] com.studioapp.soundboardkeyboard (0.1s): 1796 -> 1800 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:48   [installs] com.tairsoft.animekeyboardtheme (0.2s): 10016 -> 10084 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:48   [installs] com.tapbrainx.yokey.emojifontkeyboard (0.2s): 357866 -> 358255 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:49   [installs] com.theme.keyboard.fonts (0.3s): 112335 -> 118214 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:49   [installs] com.wallpaperscraft.keby (0.1s): 1374786 -> 1377615 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:49   [installs] dark.theme.keyboard.neon.black (0.2s): 327246 -> 330068 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:49   [installs] tổng: 41 pkg, 0 lỗi, 41 đổi số, 28s
+2026-12-02 22:31:49 Keyboard Theme: dream100.py rc=0 (0.1s) -> Dream100.md: 13 PASS, 170 loại
+Dream100.csv: +14 dòng (ngày 2026-12-02)
+2026-12-02 22:31:49 --- Sticker/Quote/Ringtone Maker ---
+2026-12-02 22:31:49 Sticker/Quote/Ringtone Maker: 3 pkg cần theo dõi
+2026-12-02 22:31:49   [installs] com.stickers.stickermaker.aistickerapp (0.1s): 3127598 -> 3127598 verdict PASS -> PASS
+2026-12-02 22:31:49   [installs] com.stickerlive.app (0.2s): 6085 -> 6210 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:50   [installs] com.echoailab.videotomp3.converter (0.2s): 157852 -> 160474 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:50   [installs] tổng: 3 pkg, 0 lỗi, 2 đổi số, 1s
+2026-12-02 22:31:50 Sticker/Quote/Ringtone Maker: dream100.py rc=0 (0.1s) -> Dream100.md: 1 PASS, 44 loại
+Dream100.csv: +1 dòng (ngày 2026-12-02)
+2026-12-02 22:31:50 --- Wallpaper/Coloring/Collage/GIF Maker ---
+2026-12-02 22:31:50 Wallpaper/Coloring/Collage/GIF Maker: 4 pkg cần theo dõi
+2026-12-02 22:31:50   [installs] com.wallpapers.wallpaper4k.livewallpaper (0.2s): 12507183 -> 12525174 verdict PASS -> PASS
+2026-12-02 22:31:50   [installs] com.abovegames.coloringcozyhome (0.2s): 693348 -> 693841 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:50   [installs] com.oakever.zencolor (0.1s): 7015127 -> 7030693 verdict PASS -> PASS
+2026-12-02 22:31:51   [installs] com.paint.by.numbers.coloring.games.doll (0.2s): 240178 -> 240891 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-02 22:31:51   [installs] tổng: 4 pkg, 0 lỗi, 4 đổi số, 1s
+2026-12-02 22:31:51 Wallpaper/Coloring/Collage/GIF Maker: dream100.py rc=0 (0.1s) -> Dream100.md: 2 PASS, 41 loại
+Dream100.csv: +2 dòng (ngày 2026-12-02)
+2026-12-02 22:31:51 --- Font/Icon Pack/Video Status Maker ---
+2026-12-02 22:31:51 Font/Icon Pack/Video Status Maker: 2 pkg cần theo dõi
+2026-12-02 22:31:51   [installs] instagramstory.maker.playvo (0.2s): 18264065 -> 18273046 verdict PASS -> PASS
+2026-12-02 22:31:51   [installs] video.filter.stagefy (0.1s): 3819701 -> 3822557 verdict PASS -> PASS
+2026-12-02 22:31:51   [installs] tổng: 2 pkg, 0 lỗi, 2 đổi số, 0s
+2026-12-02 22:31:51 Font/Icon Pack/Video Status Maker: dream100.py rc=0 (0.1s) -> Dream100.md: 2 PASS, 43 loại
+Dream100.csv: +2 dòng (ngày 2026-12-02)
+2026-12-02 22:31:51 --- Coloring / Color by Number ---
+2026-12-02 22:31:51 Coloring / Color by Number: 6 pkg cần theo dõi
+2026-12-02 22:31:51   [installs] color.number.paint.pixle.art.sort.jigsaw (0.2s): 14861670 -> 14882770 verdict PASS -> PASS
+2026-12-02 22:31:51   [installs] com.belkagames.ds (0.2s): 4273037 -> 4275156 verdict PASS -> PASS
+2026-12-02 22:31:51   [installs] com.nimblemind.gems.art.coloring.puzzle (0.1s): 987520 -> 987520 verdict PASS -> PASS
+2026-12-02 22:31:52   [installs] com.oakever.coloraura (0.2s): 3153658 -> 3153658 verdict PASS -> PASS
+2026-12-02 22:31:52   [installs] com.oakever.gemcoloring (0.1s): 2580844 -> 2614190 verdict PASS -> PASS
+2026-12-02 22:31:52   [installs] com.oakever.paintbynumber (0.2s): 12983675 -> 13027582 verdict PASS -> PASS
+2026-12-02 22:31:52   [installs] tổng: 6 pkg, 0 lỗi, 4 đổi số, 1s
+2026-12-02 22:31:52 Coloring / Color by Number: dream100.py rc=0 (0.1s) -> Dream100.md: 6 PASS, 0 loại
+Dream100.csv: +6 dòng (ngày 2026-12-02)
+2026-12-02 22:32:32 hotmap_list.mjs rc=0 (40.0s) -> us TOOLS 200
+us PERSONALIZATION 200
+us ART_AND_DESIGN 200
+us ENTERTAINMENT 200
+us LIFESTYLE 200
+us PHOTOGRAPHY 200
+us MUSIC_AND_AUDIO 200
+us GAME_CASUAL 200
+us VIDEO_PLAYERS 200
+us PRODUCTIVITY 200
+br TOOLS 200
+br PERSONALIZATION 200
+br ART_AND_DESIGN 200
+br ENTERTAINMENT 200
+br LIFESTYLE 200
+br PHOTOGRAPHY 200
+br MUSIC_AND_AUDIO 200
+br GAME_CASUAL 199
+br VIDEO_PLAYERS 200
+br PRODUCTIVITY 200
+in TOOLS 200
+in PERSONALIZATION 200
+in ART_AND_DESIGN 200
+in ENTERTAINMENT 200
+in LIFESTYLE 200
+in PHOTOGRAPHY 200
+in MUSIC_AND_AUDIO 200
+in GAME_CASUAL 200
+in VIDEO_PLAYERS 200
+in PRODUCTIVITY 200
+id TOOLS 200
+id PERSONALIZATION 200
+id ART_AND_DESIGN 200
+id ENTERTAINMENT 200
+id LIFESTYLE 200
+id PHOTOGRAPHY 200
+id MUSIC_AND_AUDIO 200
+id GAME_CASUAL 200
+id VIDEO_PLAYERS 200
+id PRODUCTIVITY 200
+mx TOOLS 200
+mx PERSONALIZATION 200
+mx ART_AND_DESIGN 200
+mx ENTERTAINMENT 200
+mx LIFESTYLE 200
+mx PHOTOGRAPHY 200
+mx MUSIC_AND_AUDIO 200
+mx GAME_CASUAL 200
+mx VIDEO_PLAYERS 200
+mx PRODUCTIVITY 200
+de TOOLS 200
+de PERSONALIZATION 200
+de ART_AND_DESIGN 200
+de ENTERTAINMENT 200
+de LIFESTYLE 200
+de PHOTOGRAPHY 200
+de MUSIC_AND_AUDIO 200
+de GAME_CASUAL 200
+de VIDEO_PLAYERS 200
+de PRODUCTIVITY 200
+jp TOOLS 200
+jp PERSONALIZATION 200
+jp ART_AND_DESIGN 175
+jp ENTERTAINMENT 200
+jp LIFESTYLE 200
+jp PHOTOGRAPHY 200
+jp MUSIC_AND_AUDIO 200
+jp GAME_CASUAL 200
+jp VIDEO_PLAYERS 200
+jp PRODUCTIVITY 200
+vn TOOLS 200
+vn PERSONALIZATION 200
+vn ART_AND_DESIGN 200
+vn ENTERTAINMENT 200
+vn LIFESTYLE 200
+vn PHOTOGRAPHY 200
+vn MUSIC_AND_AUDIO 200
+vn GAME_CASUAL 200
+vn VIDEO_PLAYERS 200
+vn PRODUCTIVITY 200
+rows 15974 unique 7427
+2026-12-02 22:32:53 market.py rc=0 (21.5s) -> 43 nhóm, 361 app, scrape OK 360
+OK — data/market.md: 43 nhóm, data/market.csv +360 dòng (2026-12-02)
+2026-12-02 22:33:00 push_tracking.py rc=0 (6.7s) -> OK — tab 'Tracking': 44 dòng
+OK — tab 'Tracking Genre': 6 dòng
+OK — tab 'Tracking Category': 9 dòng
+https://docs.google.com/spreadsheets/d/1TmHd9IAZ56Z98S76lnJcKnKrEmFJfMVnMv53gHcZMYw/edit
+2026-12-02 22:33:01 push_merged.py rc=0 (1.2s) -> OK — 40 app
+https://docs.google.com/spreadsheets/d/1TmHd9IAZ56Z98S76lnJcKnKrEmFJfMVnMv53gHcZMYw/edit
+2026-12-02 22:33:07 push_dashboard.py rc=0 (5.2s) -> OK — tab 'Data' (Looker Studio): 2691 dòng — https://docs.google.com/spreadsheets/d/1TmHd9IAZ56Z98S76lnJcKnKrEmFJfMVnMv53gHcZMYw/edit#gid=1793447599
+OK — tab 'Window' (Looker Studio): 193 dòng — https://docs.google.com/spreadsheets/d/1TmHd9IAZ56Z98S76lnJcKnKrEmFJfMVnMv53gHcZMYw/edit#gid=1703936355
+OK — tab 'Dashboard': 6 nhóm (6 có lịch sử), 66 kỳ — https://docs.google.com/spreadsheets/d/1TmHd9IAZ56Z98S76lnJcKnKrEmFJfMVnMv53gHcZMYw/edit#gid=1507402427
+OK — tab 'Dashboard Genre': 19 nhóm (6 có lịch sử), 66 kỳ — https://docs.google.com/spreadsheets/d/1TmHd9IAZ56Z98S76lnJcKnKrEmFJfMVnMv53gHcZMYw/edit#gid=647329077
+OK — tab 'Dashboard Category': 17 nhóm (9 có lịch sử), 66 kỳ — https://docs.google.com/spreadsheets/d/1TmHd9IAZ56Z98S76lnJcKnKrEmFJfMVnMv53gHcZMYw/edit#gid=1717074444
+2026-12-02 22:33:07 tổng thời gian: 2.1 phút
+2026-12-02 22:33:07 === xong ===
+
