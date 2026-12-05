@@ -360,7 +360,7 @@
 "habit": 0.0
 },
 "com.couplemaker.animecouple.couplelove": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 184,
 "habit": 0.0
 },
@@ -455,7 +455,7 @@
 "habit": 0.04
 },
 "com.edjing.edjingdjturntable": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.02
 },
@@ -575,7 +575,7 @@
 "habit": 0.0
 },
 "com.gallery.albums.photomanager": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.02
 },
@@ -805,7 +805,7 @@
 "habit": 0.0
 },
 "com.media720.games2020": {
-"date": "2026-11-25",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.005
 },
@@ -945,9 +945,9 @@
 "habit": 0.035
 },
 "com.outfit7.mytalkingtomfriends2": {
-"date": "2026-11-25",
+"date": "2026-12-05",
 "n": 200,
-"habit": 0.015
+"habit": 0.02
 },
 "com.overwolf.mcpedl": {
 "date": "2026-12-04",
@@ -1420,9 +1420,9 @@
 "habit": 0.005
 },
 "ginlemon.flowerfree": {
-"date": "2026-11-25",
+"date": "2026-12-05",
 "n": 200,
-"habit": 0.08
+"habit": 0.075
 },
 "gridplus.busjam.carpuzzle": {
 "date": "2026-12-02",
@@ -2085,7 +2085,7 @@
 "habit": 0.0051
 },
 "com.fatr.global": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.02
 },
@@ -2100,9 +2100,9 @@
 "habit": 0.065
 },
 "com.mwm.procolor": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
-"habit": 0.005
+"habit": 0.01
 },
 "com.phellax.drum": {
 "date": "2026-11-24",
@@ -2255,7 +2255,7 @@
 "habit": 0.015
 },
 "com.commsource.beautyplus": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.1
 },
@@ -2330,14 +2330,14 @@
 "habit": 0.0118
 },
 "com.tuya.smartlife": {
-"date": "2026-11-22",
-"n": 200,
-"habit": 0.08
-},
-"com.webelinx.tarot": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.075
+},
+"com.webelinx.tarot": {
+"date": "2026-12-05",
+"n": 200,
+"habit": 0.07
 },
 "live.shorttv.apps": {
 "date": "2026-11-01",
@@ -2535,7 +2535,7 @@
 "habit": 0.0
 },
 "easycontrol.controlcenter.controlpanel.simple": {
-"date": "2026-11-27",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.01
 },
@@ -2555,7 +2555,7 @@
 "habit": 0.0
 },
 "com.hp.clicker.diy.asmr.charm.master": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.0
 },
@@ -2640,8 +2640,8 @@
 "habit": 0.0
 },
 "com.romantic.lovesticker": {
-"date": "2026-11-16",
-"n": 20,
+"date": "2026-12-05",
+"n": 11,
 "habit": 0.0
 },
 "pranksounds.airhornfartsoundhaircutclipper.funnyjoke.hiprank": {
@@ -2910,9 +2910,9 @@
 "habit": 0.095
 },
 "app.ninjavpn.android": {
-"date": "2026-11-24",
+"date": "2026-12-05",
 "n": 200,
-"habit": 0.015
+"habit": 0.02
 },
 "com.cleaner.rez.cleantotal": {
 "date": "2026-11-17",
@@ -3015,17 +3015,17 @@
 "habit": 0.02
 },
 "brokenscreen.prank.on.touch.crackscreen": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.0
 },
 "com.mini1derworld.shark.empire": {
-"date": "2026-11-28",
-"n": 8,
+"date": "2026-12-05",
+"n": 11,
 "habit": 0.0
 },
 "com.planetarynetmeter.speedapp": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
 "habit": 0.0
 },
@@ -3060,9 +3060,9 @@
 "habit": 0.0
 },
 "luma.sora.pika.runway.video.ai": {
-"date": "2026-11-22",
+"date": "2026-12-05",
 "n": 200,
-"habit": 0.02
+"habit": 0.015
 },
 "com.asianmobile.aivideogenerator": {
 "date": "2026-11-30",
@@ -3230,18 +3230,18 @@
 "habit": 0.0
 },
 "com.hdcamera.digitalfiltercam.digitalcamera": {
-"date": "2026-11-28",
-"n": 2,
+"date": "2026-12-05",
+"n": 4,
 "habit": 0.0
 },
 "com.iApp.ar.drawing.traceanything": {
-"date": "2026-11-28",
+"date": "2026-12-05",
 "n": 200,
-"habit": 0.005
+"habit": 0.01
 },
 "com.pointaway.gp": {
-"date": "2026-11-28",
-"n": 68,
+"date": "2026-12-05",
+"n": 114,
 "habit": 0.0
 },
 "com.sh.mini.antistress.relaxing.games": {
@@ -3443,5 +3443,35 @@
 "date": "2026-12-04",
 "n": 0,
 "habit": null
+},
+"com.ElfizMedia.DubstepMusicCreator3RhythmMachineBeatMaker": {
+"date": "2026-12-05",
+"n": 200,
+"habit": 0.015
+},
+"com.asianmobile.paintbynumber": {
+"date": "2026-12-05",
+"n": 2,
+"habit": 0.0
+},
+"com.cricut.designspace": {
+"date": "2026-12-05",
+"n": 200,
+"habit": 0.02
+},
+"com.flykeyvpn.yoxuv.nslkg": {
+"date": "2026-12-05",
+"n": 3,
+"habit": 0.0
+},
+"com.nimbussoft.gpstracker": {
+"date": "2026-12-05",
+"n": 0,
+"habit": null
+},
+"com.ringtonestudio.wallpaper": {
+"date": "2026-12-05",
+"n": 15,
+"habit": 0.0
 }
 }
