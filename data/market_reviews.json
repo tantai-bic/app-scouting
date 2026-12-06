@@ -170,7 +170,7 @@
 "habit": 0.0
 },
 "com.airnet.birds.ringtones": {
-"date": "2026-11-29",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.0
 },
@@ -380,7 +380,7 @@
 "habit": 0.0065
 },
 "com.creator.cutecat.emojicat.sticker": {
-"date": "2026-11-19",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.005
 },
@@ -885,9 +885,9 @@
 "habit": 0.1
 },
 "com.nut.stack.sort.puzzle": {
-"date": "2026-11-29",
+"date": "2026-12-06",
 "n": 200,
-"habit": 0.005
+"habit": 0.01
 },
 "com.oakever.zencolor": {
 "date": "2026-12-02",
@@ -1485,9 +1485,9 @@
 "habit": 0.065
 },
 "me.zepeto.main": {
-"date": "2026-11-29",
+"date": "2026-12-06",
 "n": 200,
-"habit": 0.07
+"habit": 0.055
 },
 "meet.kamalkonnect": {
 "date": "2026-10-28",
@@ -1730,7 +1730,7 @@
 "habit": 0.18
 },
 "equalizer.bassbooster.volumebooster.soundeffect": {
-"date": "2026-11-29",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.005
 },
@@ -2180,8 +2180,8 @@
 "habit": 0.0
 },
 "com.draw.drawing.paint.painting.relax.paint.by.number": {
-"date": "2026-10-30",
-"n": 8,
+"date": "2026-12-06",
+"n": 10,
 "habit": 0.0
 },
 "com.expressvpn.vpn": {
@@ -2300,7 +2300,7 @@
 "habit": 0.0
 },
 "pdf.reader.pdfviewer.pdfeditor": {
-"date": "2026-11-29",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.03
 },
@@ -2310,8 +2310,8 @@
 "habit": 0.005
 },
 "com.charginganimation.batteryanimation.batterycharger": {
-"date": "2026-11-29",
-"n": 110,
+"date": "2026-12-06",
+"n": 114,
 "habit": 0.0
 },
 "com.dramavibe.stream": {
@@ -2435,9 +2435,9 @@
 "habit": 0.0
 },
 "com.musicplayer.player.mp3mp4avi.media": {
-"date": "2026-11-11",
-"n": 184,
-"habit": 0.0054
+"date": "2026-12-06",
+"n": 200,
+"habit": 0.005
 },
 "com.radiant.battery.charging.animation": {
 "date": "2026-11-26",
@@ -2550,7 +2550,7 @@
 "habit": 0.005
 },
 "com.cheezteam.org": {
-"date": "2026-11-28",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.0
 },
@@ -2580,7 +2580,7 @@
 "habit": 0.17
 },
 "com.sharekaro.app": {
-"date": "2026-11-29",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.01
 },
@@ -2645,7 +2645,7 @@
 "habit": 0.0
 },
 "pranksounds.airhornfartsoundhaircutclipper.funnyjoke.hiprank": {
-"date": "2026-11-23",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.0
 },
@@ -2700,9 +2700,9 @@
 "habit": 0.005
 },
 "moe.shizuku.privileged.api": {
-"date": "2026-11-26",
+"date": "2026-12-06",
 "n": 200,
-"habit": 0.015
+"habit": 0.02
 },
 "photo.hidepicture.album.gallery": {
 "date": "2026-12-01",
@@ -2815,7 +2815,7 @@
 "habit": 0.0
 },
 "claptofind.claptofindmyphone.phonefinder": {
-"date": "2026-11-29",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.0
 },
@@ -2830,13 +2830,13 @@
 "habit": 0.0
 },
 "com.highsecure.ledkeyboard": {
-"date": "2026-11-29",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.01
 },
 "com.mypalmist.ai.palm.reader": {
-"date": "2026-11-14",
-"n": 2,
+"date": "2026-12-06",
+"n": 7,
 "habit": 0.0
 },
 "com.secureapps.charger.removal.alarm": {
@@ -3260,13 +3260,13 @@
 "habit": 0.0
 },
 "com.fpsbooster.fps120": {
-"date": "2026-11-29",
+"date": "2026-12-06",
 "n": 200,
 "habit": 0.0
 },
 "com.swiftclean.storage": {
-"date": "2026-11-29",
-"n": 3,
+"date": "2026-12-06",
+"n": 9,
 "habit": 0.0
 },
 "com.tie.imagerator": {
@@ -3473,5 +3473,30 @@
 "date": "2026-12-05",
 "n": 15,
 "habit": 0.0
+},
+"color.queue.shooter": {
+"date": "2026-12-06",
+"n": 200,
+"habit": 0.005
+},
+"com.aloha.browser": {
+"date": "2026-12-06",
+"n": 200,
+"habit": 0.06
+},
+"com.diamond.painting.art.craft.color.coloring.by.number": {
+"date": "2026-12-06",
+"n": 37,
+"habit": 0.0
+},
+"com.fotocampro.hdcamera.photoeditor": {
+"date": "2026-12-06",
+"n": 3,
+"habit": 0.0
+},
+"com.soundcorset.client.android": {
+"date": "2026-12-06",
+"n": 200,
+"habit": 0.095
 }
 }

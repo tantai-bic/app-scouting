@@ -18309,3 +18309,396 @@ google.auth.exceptions.RefreshError: ('invalid_grant: Account has been deleted',
 2026-12-05 08:53:45 tổng thời gian: 1.0 phút
 2026-12-05 08:53:45 === xong với 3 lỗi: push_tracking.py: refresh token hết hạn/bị thu hồi (invalid_grant) — tạo lại token.json (OAuth app ở chế độ Testing thì token chỉ sống 7 ngày) ; push_merged.py: refresh token hết hạn/bị thu hồi (invalid_grant) — tạo lại token.json (OAuth app ở chế độ Testing thì token chỉ sống 7 ngày) ; push_dashboard.py: refresh token hết hạn/bị thu hồi (invalid_grant) — tạo lại token.json (OAuth app ở chế độ Testing thì token chỉ sống 7 ngày) ===
 
+2026-12-06 08:38:42 === bắt đầu daily_tracking ===
+2026-12-06 08:38:42 [env] host=runnervm5g69j os=Linux-7.0.0-1020-azure-x86_64-with-glibc2.43 python=3.14.10
+2026-12-06 08:38:42 [env] utc_now=2026-12-06 08:38:42 TODAY(local)=2026-12-06
+2026-12-06 08:38:42 [env] github event=schedule run_id=47628931075 attempt=1 sha=cb989e3
+2026-12-06 08:38:42 [env] token.json: account=? expiry=2026-09-18T04:54:04Z có refresh_token=True
+2026-12-06 08:38:42 --- Widget / Control Panel ---
+2026-12-06 08:38:42 Widget / Control Panel: 60 pkg cần theo dõi
+2026-12-06 08:38:42   [installs] com.dongbasiki.easycontrol.controlpanel.os (0.2s): 2302173 -> 2303255 verdict PASS -> PASS
+2026-12-06 08:38:42   [installs] easycontrol.controlcenter.controlpanel.simple (0.2s): 15330559 -> 15330559 verdict FAIL:too-old -> FAIL:too-old
+2026-12-06 08:38:43   [installs] com.control.widget.custom.panel.wallpaper.pack (0.2s): 12085871 -> 12098072 verdict PASS -> PASS
+2026-12-06 08:38:43   [installs] com.ivilamobie.controlcenter.handy (0.1s): 139259 -> 139612 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:38:43   [installs] com.stormvortex.theme.control.panel (0.2s): 24129 -> 24156 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:38:43   [installs] leva.controlcenterios.notificationcenter (0.1s): 1851386 -> 1852914 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:38:43   [installs] easypanel.controlpanel.controlwidget.theme.easycontrol (0.1s): 794822 -> 797268 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:38:49   [installs] com.ioscontrol.themed.control.center.smart (5.9s): 29573667 -> 29588772 verdict PASS -> PASS
+2026-12-06 08:38:49   [installs] os.control.center.status.navigation (0.2s): 308847 -> 309528 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:38:53   [installs] control.center.ioscontrol.micontrol.controlcenter (4.2s): 100135 -> 100165 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:38:53   [installs] com.widgets.themed.control.center (0.1s): 164879 -> 164911 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:01   [installs] lỗi scrape widget.themes.icon.controller.app (7.1s): App not found(404). — giữ số cũ
+2026-12-06 08:39:01   [installs] com.tools.controlcenter.max.tool.easy (0.1s): 446945 -> 447098 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:01   [installs] com.icontrol.easy.widgets.themes (0.1s): 46044922 -> 46044922 verdict PASS -> PASS
+2026-12-06 08:39:01   [installs] com.zenpanel.control.widget.theme (0.2s): 215083 -> 215115 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:01   [installs] com.control.widget.theme.panel (0.1s): 125514 -> 127220 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:01   [installs] com.wico.control.panel.theme.custom.center.setting (0.1s): 389836 -> 389842 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:01   [installs] com.quickios.controlcenter (0.2s): 264641 -> 264965 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:02   [installs] lỗi scrape com.control.center.ios.tool (0.1s): App not found(404). — giữ số cũ
+2026-12-06 08:39:02   [installs] com.mahmoudzadah.glassifywidgets (0.1s): 1415637 -> 1423937 verdict PASS -> PASS
+2026-12-06 08:39:02   [installs] ac.themes.wallpapers.widgets (0.1s): 2416444 -> 2430589 verdict PASS -> PASS
+2026-12-06 08:39:02   [installs] com.icons.widgets.control.center.pink.black.themely (0.1s): 14714417 -> 14733536 verdict PASS -> PASS
+2026-12-06 08:39:02   [installs] com.flyer.theme (0.2s): 2737140 -> 2740406 verdict PASS -> PASS
+2026-12-06 08:39:02   [installs] com.themix.theme.widget.control (0.1s): 1675964 -> 1677453 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:02   [installs] com.widget.icon.theme (0.1s): 20995237 -> 21027902 verdict PASS -> PASS
+2026-12-06 08:39:03   [installs] com.themeflow.widgets.themes.appicon.wallpaper (0.2s): 1022140 -> 1028795 verdict PASS -> PASS
+2026-12-06 08:39:03   [installs] com.dt.control.widgets.themes.panel (0.1s): 29678 -> 29718 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:03   [installs] com.themed.widget.control.custom.panel.wallpaper (0.1s): 4170 -> 4171 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:03   [installs] com.lumi.control.center.widget.themes (0.1s): 158 -> 159 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:03   [installs] com.lutech.control.widget (0.1s): 203957 -> 203966 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:03   [installs] com.center.control.quick.settings.panel (0.2s): 555195 -> 555240 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:03   [installs] com.controlo.easy.controlcenter.widget.theme (0.1s): 436377 -> 441974 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:04   [installs] com.widget.cute.theme.diy.icon.kawaii.wallpaper.aesthetic.custom.homescreen (0.1s): 24298 -> 24320 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:04   [installs] lỗi scrape com.nsapps.controlpanel (0.2s): App not found(404). — giữ số cũ
+2026-12-06 08:39:06   [installs] lỗi scrape com.widgetvibes.iwidgy (1.8s): App not found(404). — giữ số cũ
+2026-12-06 08:39:06   [installs] com.glassywidgets.app (0.1s): 192461 -> 193342 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:06   [installs] com.jndapp.minimal.widgets (0.1s): 834509 -> 838227 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:06   [installs] com.asianmobile.launcheros (0.1s): 11448558 -> 11454763 verdict PASS -> FAIL:too-old
+2026-12-06 08:39:06   [installs] com.widget.aestheticwidgets (0.2s): 85418 -> 85558 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:06   [installs] studio.widgets.android (0.2s): 117799 -> 118206 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:07   [installs] com.ios.lockscreen.liquid (0.1s): 4535844 -> 4566353 verdict PASS -> PASS
+2026-12-06 08:39:07   [installs] com.themebox.icons.widgets (0.1s): 13207185 -> 13212247 verdict PASS -> PASS
+2026-12-06 08:39:07   [installs] com.iconchanger.themes.widget.controlcenter (0.1s): 1356154 -> 1416247 verdict PASS -> PASS
+2026-12-06 08:39:07   [installs] themepack.widgets.icons.wallpaper.theme.customize.aesthetic (0.2s): 272851 -> 274893 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:07   [installs] com.themes.lab.diy.widget.icon.changer (0.1s): 807539 -> 808972 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:07   [installs] com.themeshub.widgets.iconchanger (0.1s): 900897 -> 904487 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:07   [installs] com.cdt.themebox.themeiconwidget (0.2s): 5860723 -> 5864894 verdict PASS -> PASS
+2026-12-06 08:39:08   [installs] com.controlapp.custompanel.app (0.2s): 562257 -> 562346 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:08   [installs] com.temporal.android16.control.center (0.1s): 49857 -> 50044 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:08   [installs] com.control.center.ioscontrol (0.1s): 7751212 -> 7751311 verdict FAIL:too-old -> FAIL:too-old
+2026-12-06 08:39:08   [installs] lỗi scrape com.bigsoft.controlpanel.controlcenter (0.1s): App not found(404). — giữ số cũ
+2026-12-06 08:39:08   [installs] com.controlpanel.icons.widgets.panels (0.1s): 5021 -> 5025 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:08   [installs] lỗi scrape com.nexify.controlcenter.quicksettings (0.1s): App not found(404). — giữ số cũ
+2026-12-06 08:39:10   [installs] com.panelcontrol.contolcenter (1.3s): 2973 -> 3230 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:10   [installs] lỗi scrape com.dynamic.island.dynamicisland.app (0.1s): App not found(404). — giữ số cũ
+2026-12-06 08:39:10   [installs] tr.com.eywin.dynamic.island.notch (0.1s): 1737848 -> 1747360 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:10   [installs] lỗi scrape com.dynamic.island.dynamicisland.notch (0.1s): App not found(404). — giữ số cũ
+2026-12-06 08:39:10   [installs] com.cute.emoji.battery.icon.widget.customize.emojisticker.statusbar (0.1s): 16158785 -> 16174022 verdict PASS -> PASS
+2026-12-06 08:39:10   [installs] com.photo.widget (0.1s): 49127 -> 49490 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:10   [installs] com.hexatech.pixwidget (0.1s): 2114 -> 2115 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:10   [installs] tổng: 60 pkg, 8 lỗi, 50 đổi số, 28s
+2026-12-06 08:39:10 Widget / Control Panel: dream100.py rc=0 (0.1s) -> Dream100.md: 15 PASS, 193 loại
+Dream100.csv: +19 dòng (ngày 2026-12-06)
+2026-12-06 08:39:10 --- Keyboard Theme ---
+2026-12-06 08:39:10 Keyboard Theme: 41 pkg cần theo dõi
+2026-12-06 08:39:10   [installs] app.emoji.keyboard (0.1s): 48861 -> 49598 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:11   [installs] com.akmobile.ledkeyboard.flash (0.2s): 1217720 -> 1219490 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:11   [installs] com.appqubit.ledkeyboard (0.1s): 1900 -> 1902 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:11   [installs] com.artkeyboard.aikeyboard.fonts.keyboard (0.1s): 3383887 -> 3385085 verdict PASS -> PASS
+2026-12-06 08:39:11   [installs] com.asianmobile.emojikeyboard (0.1s): 487632 -> 490986 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:11   [installs] com.asianmobile.fontskeyboard (0.2s): 24946745 -> 24959116 verdict PASS -> PASS
+2026-12-06 08:39:11   [installs] com.aurax.neonledkeyboard.xboard.theme (0.2s): 153897 -> 155089 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:11   [installs] com.cem.cute.cat.keyboard (0.1s): 2002659 -> 2002671 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:12   [installs] com.cem.keyboard.designer.custom.theme (0.2s): 447969 -> 447993 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:12   [installs] com.cute.bear.super.theme.input.app (0.1s): 86146 -> 86409 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:12   [installs] com.cute.bow.cat.super.theme.input.app (0.1s): 211530 -> 212634 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:12   [installs] com.diy.rgb.led.mechanical.keyboard.custom.keyboard.game.keyboard (0.1s): 4669102 -> 4689032 verdict PASS -> PASS
+2026-12-06 08:39:12   [installs] com.dtp.themes.wallpaper.widget.keyboard (0.1s): 332428 -> 332556 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:12   [installs] com.emoji.cutekeyboard.themes.fontkeyboard (0.1s): 5177506 -> 5197247 verdict PASS -> PASS
+2026-12-06 08:39:12   [installs] com.emoji.keyboard.fonts.theme (0.1s): 465553 -> 465940 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:13   [installs] com.emoji.keyboard.soundtheme (0.2s): 3603863 -> 3614613 verdict PASS -> PASS
+2026-12-06 08:39:13   [installs] com.emoji.keyboard.stylish.fonts (0.1s): 1064088 -> 1067400 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:13   [installs] com.fontskeyboard.maker.theme (0.1s): 6858114 -> 6858114 verdict PASS -> PASS
+2026-12-06 08:39:13   [installs] com.grownapp.myfontskeyboard (0.1s): 7388949 -> 7397703 verdict PASS -> PASS
+2026-12-06 08:39:16   [installs] com.gsmobile.ledkeyboard (3.5s): 1822980 -> 1823823 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:17   [installs] com.highsecure.ledkeyboard (0.1s): 6191644 -> 6205587 verdict PASS -> PASS
+2026-12-06 08:39:19   [installs] com.ikeyboard.theme.pink.aura.love.theme (2.4s): 2707652 -> 2727097 verdict PASS -> PASS
+2026-12-06 08:39:19   [installs] com.ikeyboard.theme.sticker.emoji.memes.maker (0.1s): 9554649 -> 9554649 verdict PASS -> PASS
+2026-12-06 08:39:19   [installs] com.jkleo.mechanical.keyboard.themes.switchkey (0.1s): 4590 -> 4607 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:19   [installs] com.keyboard.theme.fontboard.mask.stylish (0.1s): 5765570 -> 5767050 verdict PASS -> PASS
+2026-12-06 08:39:19   [installs] com.keyza.keyboard.themes (0.1s): 11832 -> 11838 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:20   [installs] com.led.keyboard.emoji.fonts.aesthetic (0.1s): 51156 -> 51165 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:20   [installs] com.mechanical.keyboard.rgb.led (0.1s): 849 -> 861 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:20   [installs] com.mediatech.ledkeyboardtheme (0.1s): 10136 -> 10143 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:20   [installs] com.mtk.themekeyboardanime (0.1s): 9058 -> 9133 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:20   [installs] com.nexa.neon.emoji.keyboard.soundtheme (0.2s): 1069755 -> 1080954 verdict PASS -> PASS
+2026-12-06 08:39:20   [installs] com.photokeyboard.aifontkeyboard (0.1s): 30555 -> 30694 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:20   [installs] com.purple.cherry.super.theme.input.app (0.2s): 1591997 -> 1607078 verdict PASS -> PASS
+2026-12-06 08:39:21   [installs] com.sd.custom.keyboard.stylish.emoji.font (0.2s): 294315 -> 295083 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:21   [installs] com.smartkeyboard.emojikeyboard.fontskeyboard.multilingual.keyboard (0.1s): 17742 -> 17752 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:21   [installs] com.studioapp.soundboardkeyboard (0.1s): 1807 -> 1811 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:21   [installs] com.tairsoft.animekeyboardtheme (0.1s): 10223 -> 10275 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:21   [installs] com.tapbrainx.yokey.emojifontkeyboard (0.1s): 359063 -> 359423 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:21   [installs] com.theme.keyboard.fonts (0.1s): 136333 -> 145089 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:21   [installs] com.wallpaperscraft.keby (0.1s): 1382740 -> 1385378 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:21   [installs] dark.theme.keyboard.neon.black (0.1s): 331552 -> 333073 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:21   [installs] tổng: 41 pkg, 0 lỗi, 39 đổi số, 11s
+2026-12-06 08:39:22 Keyboard Theme: dream100.py rc=0 (0.1s) -> Dream100.md: 13 PASS, 170 loại
+Dream100.csv: +14 dòng (ngày 2026-12-06)
+2026-12-06 08:39:22 --- Sticker/Quote/Ringtone Maker ---
+2026-12-06 08:39:22 Sticker/Quote/Ringtone Maker: 3 pkg cần theo dõi
+2026-12-06 08:39:22   [installs] com.stickers.stickermaker.aistickerapp (0.2s): 3150019 -> 3156594 verdict PASS -> PASS
+2026-12-06 08:39:22   [installs] com.stickerlive.app (0.1s): 6504 -> 6756 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:22   [installs] com.echoailab.videotomp3.converter (0.2s): 164084 -> 166080 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:22   [installs] tổng: 3 pkg, 0 lỗi, 3 đổi số, 1s
+2026-12-06 08:39:22 Sticker/Quote/Ringtone Maker: dream100.py rc=0 (0.1s) -> Dream100.md: 1 PASS, 44 loại
+Dream100.csv: +1 dòng (ngày 2026-12-06)
+2026-12-06 08:39:22 --- Wallpaper/Coloring/Collage/GIF Maker ---
+2026-12-06 08:39:22 Wallpaper/Coloring/Collage/GIF Maker: 4 pkg cần theo dõi
+2026-12-06 08:39:22   [installs] com.wallpapers.wallpaper4k.livewallpaper (0.2s): 12541918 -> 12547409 verdict PASS -> PASS
+2026-12-06 08:39:22   [installs] com.abovegames.coloringcozyhome (0.1s): 694601 -> 694985 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:23   [installs] com.oakever.zencolor (0.1s): 7077917 -> 7092208 verdict PASS -> PASS
+2026-12-06 08:39:23   [installs] com.paint.by.numbers.coloring.games.doll (0.1s): 242190 -> 242842 verdict FAIL:dl/day<5k -> FAIL:dl/day<5k
+2026-12-06 08:39:23   [installs] tổng: 4 pkg, 0 lỗi, 4 đổi số, 1s
+2026-12-06 08:39:23 Wallpaper/Coloring/Collage/GIF Maker: dream100.py rc=0 (0.1s) -> Dream100.md: 2 PASS, 41 loại
+Dream100.csv: +2 dòng (ngày 2026-12-06)
+2026-12-06 08:39:23 --- Font/Icon Pack/Video Status Maker ---
+2026-12-06 08:39:23 Font/Icon Pack/Video Status Maker: 2 pkg cần theo dõi
+2026-12-06 08:39:23   [installs] instagramstory.maker.playvo (0.1s): 18305352 -> 18305352 verdict PASS -> PASS
+2026-12-06 08:39:23   [installs] video.filter.stagefy (0.1s): 3829244 -> 3833263 verdict PASS -> PASS
+2026-12-06 08:39:23   [installs] tổng: 2 pkg, 0 lỗi, 1 đổi số, 0s
+2026-12-06 08:39:23 Font/Icon Pack/Video Status Maker: dream100.py rc=0 (0.1s) -> Dream100.md: 2 PASS, 43 loại
+Dream100.csv: +2 dòng (ngày 2026-12-06)
+2026-12-06 08:39:23 --- Coloring / Color by Number ---
+2026-12-06 08:39:23 Coloring / Color by Number: 6 pkg cần theo dõi
+2026-12-06 08:39:23   [installs] color.number.paint.pixle.art.sort.jigsaw (0.1s): 14925778 -> 14947682 verdict PASS -> PASS
+2026-12-06 08:39:23   [installs] com.belkagames.ds (0.1s): 4277208 -> 4277208 verdict PASS -> PASS
+2026-12-06 08:39:23   [installs] com.nimblemind.gems.art.coloring.puzzle (0.1s): 996651 -> 996651 verdict PASS -> PASS
+2026-12-06 08:39:24   [installs] com.oakever.coloraura (0.1s): 3155193 -> 3155948 verdict PASS -> PASS
+2026-12-06 08:39:24   [installs] com.oakever.gemcoloring (0.2s): 2631474 -> 2661688 verdict PASS -> PASS
+2026-12-06 08:39:24   [installs] com.oakever.paintbynumber (0.1s): 13129478 -> 13161048 verdict PASS -> PASS
+2026-12-06 08:39:24   [installs] tổng: 6 pkg, 0 lỗi, 4 đổi số, 1s
+2026-12-06 08:39:24 Coloring / Color by Number: dream100.py rc=0 (0.1s) -> Dream100.md: 6 PASS, 0 loại
+Dream100.csv: +6 dòng (ngày 2026-12-06)
+2026-12-06 08:40:16 hotmap_list.mjs rc=0 (52.3s) -> us TOOLS 200
+us PERSONALIZATION 200
+us ART_AND_DESIGN 200
+us ENTERTAINMENT 200
+us LIFESTYLE 200
+us PHOTOGRAPHY 200
+us MUSIC_AND_AUDIO 200
+us GAME_CASUAL 200
+us VIDEO_PLAYERS 200
+us PRODUCTIVITY 200
+br TOOLS 200
+br PERSONALIZATION 200
+br ART_AND_DESIGN 200
+br ENTERTAINMENT 200
+br LIFESTYLE 200
+br PHOTOGRAPHY 200
+br MUSIC_AND_AUDIO 200
+br GAME_CASUAL 200
+br VIDEO_PLAYERS 200
+br PRODUCTIVITY 200
+in TOOLS 200
+in PERSONALIZATION 200
+in ART_AND_DESIGN 200
+in ENTERTAINMENT 200
+in LIFESTYLE 200
+in PHOTOGRAPHY 200
+in MUSIC_AND_AUDIO 200
+in GAME_CASUAL 200
+in VIDEO_PLAYERS 200
+in PRODUCTIVITY 200
+id TOOLS 200
+id PERSONALIZATION 200
+id ART_AND_DESIGN 200
+id ENTERTAINMENT 200
+id LIFESTYLE 200
+id PHOTOGRAPHY 200
+id MUSIC_AND_AUDIO 200
+id GAME_CASUAL 200
+id VIDEO_PLAYERS 200
+id PRODUCTIVITY 200
+mx TOOLS 200
+mx PERSONALIZATION 200
+mx ART_AND_DESIGN 200
+mx ENTERTAINMENT 200
+mx LIFESTYLE 200
+mx PHOTOGRAPHY 200
+mx MUSIC_AND_AUDIO 200
+mx GAME_CASUAL 200
+mx VIDEO_PLAYERS 200
+mx PRODUCTIVITY 200
+de TOOLS 200
+de PERSONALIZATION 200
+de ART_AND_DESIGN 200
+de ENTERTAINMENT 200
+de LIFESTYLE 200
+de PHOTOGRAPHY 200
+de MUSIC_AND_AUDIO 200
+de GAME_CASUAL 200
+de VIDEO_PLAYERS 200
+de PRODUCTIVITY 200
+jp TOOLS 200
+jp PERSONALIZATION 200
+jp ART_AND_DESIGN 174
+jp ENTERTAINMENT 200
+jp LIFESTYLE 200
+jp PHOTOGRAPHY 200
+jp MUSIC_AND_AUDIO 200
+jp GAME_CASUAL 200
+jp VIDEO_PLAYERS 200
+jp PRODUCTIVITY 200
+vn TOOLS 200
+vn PERSONALIZATION 200
+vn ART_AND_DESIGN 200
+vn ENTERTAINMENT 200
+vn LIFESTYLE 200
+vn PHOTOGRAPHY 200
+vn MUSIC_AND_AUDIO 200
+vn GAME_CASUAL 200
+vn VIDEO_PLAYERS 200
+vn PRODUCTIVITY 200
+rows 15974 unique 7376
+2026-12-06 08:40:46 market.py rc=0 (29.7s) -> 43 nhóm, 363 app, scrape OK 363
+OK — data/market.md: 43 nhóm, data/market.csv +363 dòng (2026-12-06)
+2026-12-06 08:40:47 push_tracking.py rc=1 (0.8s) -> [stderr] Traceback (most recent call last):
+  File "/home/runner/work/app-scouting/app-scouting/scripts/push_tracking.py", line 144, in <module>
+    write_tab(SHEET_NAME, values, app_rules)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/app-scouting/app-scouting/scripts/push_tracking.py", line 102, in write_tab
+    meta = svc.get(spreadsheetId=SID, fields="sheets(properties,conditionalFormats)").execute()["sheets"]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/googleapiclient/http.py", line 923, in execute
+    resp, content = _retry_request(
+                    ~~~~~~~~~~~~~~^
+        http,
+        ^^^^^
+    ...<7 lines>...
+        headers=self.headers,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/googleapiclient/http.py", line 191, in _retry_request
+    resp, content = http.request(uri, method, *args, **kwargs)
+                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google_auth_httplib2.py", line 205, in request
+    self.credentials.before_request(self._request, method, uri, request_headers)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/auth/credentials.py", line 240, in before_request
+    self._blocking_refresh(request)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/auth/credentials.py", line 203, in _blocking_refresh
+    self.refresh(request)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/auth/credentials.py", line 517, in refresh
+    self._perform_refresh_token(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/oauth2/credentials.py", line 435, in _perform_refresh_token
+    ) = reauth.refresh_grant(
+        ~~~~~~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<6 lines>...
+        enable_reauth_refresh=self._enable_reauth_refresh,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/oauth2/reauth.py", line 370, in refresh_grant
+    _client._handle_error_response(response_data, retryable_error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/oauth2/_client.py", line 73, in _handle_error_response
+    raise exceptions.RefreshError(
+        error_details, response_data, retryable=retryable_error
+    )
+google.auth.exceptions.RefreshError: ('invalid_grant: Account has been deleted', {'error': 'invalid_grant', 'error_description': 'Account has been deleted'})
+2026-12-06 08:40:47 [LỖI] push_tracking.py: refresh token hết hạn/bị thu hồi (invalid_grant) — tạo lại token.json (OAuth app ở chế độ Testing thì token chỉ sống 7 ngày)
+2026-12-06 08:40:47 push_merged.py rc=1 (0.5s) -> [stderr] Traceback (most recent call last):
+  File "/home/runner/work/app-scouting/app-scouting/scripts/push_merged.py", line 48, in <module>
+    meta = svc.get(spreadsheetId=SID, fields="sheets.properties").execute()["sheets"]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/googleapiclient/http.py", line 923, in execute
+    resp, content = _retry_request(
+                    ~~~~~~~~~~~~~~^
+        http,
+        ^^^^^
+    ...<7 lines>...
+        headers=self.headers,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/googleapiclient/http.py", line 191, in _retry_request
+    resp, content = http.request(uri, method, *args, **kwargs)
+                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google_auth_httplib2.py", line 205, in request
+    self.credentials.before_request(self._request, method, uri, request_headers)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/auth/credentials.py", line 240, in before_request
+    self._blocking_refresh(request)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/auth/credentials.py", line 203, in _blocking_refresh
+    self.refresh(request)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/auth/credentials.py", line 517, in refresh
+    self._perform_refresh_token(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/oauth2/credentials.py", line 435, in _perform_refresh_token
+    ) = reauth.refresh_grant(
+        ~~~~~~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<6 lines>...
+        enable_reauth_refresh=self._enable_reauth_refresh,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/oauth2/reauth.py", line 370, in refresh_grant
+    _client._handle_error_response(response_data, retryable_error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/oauth2/_client.py", line 73, in _handle_error_response
+    raise exceptions.RefreshError(
+        error_details, response_data, retryable=retryable_error
+    )
+google.auth.exceptions.RefreshError: ('invalid_grant: Account has been deleted', {'error': 'invalid_grant', 'error_description': 'Account has been deleted'})
+2026-12-06 08:40:47 [LỖI] push_merged.py: refresh token hết hạn/bị thu hồi (invalid_grant) — tạo lại token.json (OAuth app ở chế độ Testing thì token chỉ sống 7 ngày)
+2026-12-06 08:40:49 push_dashboard.py rc=1 (1.5s) -> [stderr] Traceback (most recent call last):
+  File "/home/runner/work/app-scouting/app-scouting/scripts/push_dashboard.py", line 222, in <module>
+    write_looker_tab("Data", data_values, [0])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/app-scouting/app-scouting/scripts/push_dashboard.py", line 208, in write_looker_tab
+    meta = svc.get(spreadsheetId=SID, fields="sheets.properties").execute()["sheets"]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/googleapiclient/http.py", line 923, in execute
+    resp, content = _retry_request(
+                    ~~~~~~~~~~~~~~^
+        http,
+        ^^^^^
+    ...<7 lines>...
+        headers=self.headers,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/googleapiclient/http.py", line 191, in _retry_request
+    resp, content = http.request(uri, method, *args, **kwargs)
+                    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google_auth_httplib2.py", line 205, in request
+    self.credentials.before_request(self._request, method, uri, request_headers)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/auth/credentials.py", line 240, in before_request
+    self._blocking_refresh(request)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/auth/credentials.py", line 203, in _blocking_refresh
+    self.refresh(request)
+    ~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/auth/credentials.py", line 517, in refresh
+    self._perform_refresh_token(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/oauth2/credentials.py", line 435, in _perform_refresh_token
+    ) = reauth.refresh_grant(
+        ~~~~~~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<6 lines>...
+        enable_reauth_refresh=self._enable_reauth_refresh,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/oauth2/reauth.py", line 370, in refresh_grant
+    _client._handle_error_response(response_data, retryable_error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages/google/oauth2/_client.py", line 73, in _handle_error_response
+    raise exceptions.RefreshError(
+        error_details, response_data, retryable=retryable_error
+    )
+google.auth.exceptions.RefreshError: ('invalid_grant: Account has been deleted', {'error': 'invalid_grant', 'error_description': 'Account has been deleted'})
+2026-12-06 08:40:49 [LỖI] push_dashboard.py: refresh token hết hạn/bị thu hồi (invalid_grant) — tạo lại token.json (OAuth app ở chế độ Testing thì token chỉ sống 7 ngày)
+2026-12-06 08:40:49 tổng thời gian: 2.1 phút
+2026-12-06 08:40:49 === xong với 3 lỗi: push_tracking.py: refresh token hết hạn/bị thu hồi (invalid_grant) — tạo lại token.json (OAuth app ở chế độ Testing thì token chỉ sống 7 ngày) ; push_merged.py: refresh token hết hạn/bị thu hồi (invalid_grant) — tạo lại token.json (OAuth app ở chế độ Testing thì token chỉ sống 7 ngày) ; push_dashboard.py: refresh token hết hạn/bị thu hồi (invalid_grant) — tạo lại token.json (OAuth app ở chế độ Testing thì token chỉ sống 7 ngày) ===
+
