@@ -45,7 +45,7 @@
 "habit": 0.0
 },
 "app.jumpjumpvpn.jumpjumpvpn": {
-"date": "2026-12-02",
+"date": "2026-12-10",
 "n": 200,
 "habit": 0.01
 },
@@ -290,9 +290,9 @@
 "habit": 0.055
 },
 "com.binary.hyperdroid": {
-"date": "2026-11-25",
+"date": "2026-12-10",
 "n": 200,
-"habit": 0.02
+"habit": 0.015
 },
 "com.blackmagicdesign.android.blackmagiccam": {
 "date": "2026-11-23",
@@ -330,7 +330,7 @@
 "habit": 0.0
 },
 "com.charginganimation.charging.screen.theme.app.battery.show": {
-"date": "2026-11-27",
+"date": "2026-12-10",
 "n": 200,
 "habit": 0.0
 },
@@ -1380,7 +1380,7 @@
 "habit": 0.02
 },
 "filmcamera.vintagecamera.digitalcamera.retrocamera": {
-"date": "2026-11-24",
+"date": "2026-12-10",
 "n": 200,
 "habit": 0.0
 },
@@ -1580,9 +1580,9 @@
 "habit": 0.01
 },
 "photo.photovault.hidepictures.gallery.lockgallery": {
-"date": "2026-11-22",
+"date": "2026-12-10",
 "n": 200,
-"habit": 0.005
+"habit": 0.01
 },
 "photocollage.photoeditor.collagemaker": {
 "date": "2026-12-09",
@@ -2135,9 +2135,9 @@
 "habit": 0.015
 },
 "com.splendapps.decibel": {
-"date": "2026-10-29",
+"date": "2026-12-10",
 "n": 200,
-"habit": 0.01
+"habit": 0.0
 },
 "com.supervpn.vpn.free.proxy": {
 "date": "2026-11-12",
@@ -2375,8 +2375,8 @@
 "habit": 0.0
 },
 "com.ai.aiphoto.aivideo.creator.generator": {
-"date": "2026-11-10",
-"n": 46,
+"date": "2026-12-10",
+"n": 95,
 "habit": 0.0
 },
 "com.fc.live.idol.prank.video.call.chat.phone.fun": {
@@ -2515,7 +2515,7 @@
 "habit": null
 },
 "com.liontool.coloring.creative.art": {
-"date": "2026-11-06",
+"date": "2026-12-10",
 "n": 200,
 "habit": 0.015
 },
@@ -2825,8 +2825,8 @@
 "habit": 0.0
 },
 "com.daily.horoscope.palmreader": {
-"date": "2026-11-14",
-"n": 5,
+"date": "2026-12-10",
+"n": 10,
 "habit": 0.0
 },
 "com.highsecure.ledkeyboard": {
@@ -3573,5 +3573,15 @@
 "date": "2026-12-09",
 "n": 6,
 "habit": 0.0
+},
+"com.aipalmistry.scan.fortune.app": {
+"date": "2026-12-10",
+"n": 1,
+"habit": 0.0
+},
+"com.gps.map.camera.photo.pkv": {
+"date": "2026-12-10",
+"n": 200,
+"habit": 0.035
 }
 }
