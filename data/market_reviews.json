@@ -375,8 +375,8 @@
 "habit": 0.0
 },
 "com.create.fpesticker.fpeoc.fpemaker": {
-"date": "2026-11-25",
-"n": 153,
+"date": "2026-12-12",
+"n": 155,
 "habit": 0.0065
 },
 "com.creator.cutecat.emojicat.sticker": {
@@ -455,7 +455,7 @@
 "habit": 0.05
 },
 "com.edjing.edjingdjturntable": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.02
 },
@@ -575,7 +575,7 @@
 "habit": 0.0
 },
 "com.gallery.albums.photomanager": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.02
 },
@@ -805,7 +805,7 @@
 "habit": 0.0
 },
 "com.media720.games2020": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.005
 },
@@ -945,7 +945,7 @@
 "habit": 0.035
 },
 "com.outfit7.mytalkingtomfriends2": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.02
 },
@@ -1420,7 +1420,7 @@
 "habit": 0.005
 },
 "ginlemon.flowerfree": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.075
 },
@@ -1930,9 +1930,9 @@
 "habit": 0.085
 },
 "com.paidsurveys.polls": {
-"date": "2026-12-01",
+"date": "2026-12-12",
 "n": 200,
-"habit": 0.06
+"habit": 0.065
 },
 "com.rec.screen": {
 "date": "2026-12-09",
@@ -2330,14 +2330,14 @@
 "habit": 0.0118
 },
 "com.tuya.smartlife": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
-"habit": 0.075
+"habit": 0.085
 },
 "com.webelinx.tarot": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
-"habit": 0.07
+"habit": 0.075
 },
 "live.shorttv.apps": {
 "date": "2026-11-01",
@@ -2465,7 +2465,7 @@
 "habit": 0.005
 },
 "com.gpscamera.map.location.geotagphoto": {
-"date": "2026-12-04",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.01
 },
@@ -2535,7 +2535,7 @@
 "habit": 0.0
 },
 "easycontrol.controlcenter.controlpanel.simple": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.01
 },
@@ -2555,7 +2555,7 @@
 "habit": 0.0
 },
 "com.hp.clicker.diy.asmr.charm.master": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.0
 },
@@ -2685,7 +2685,7 @@
 "habit": 0.045
 },
 "com.wallpapers.wallpaper4k.livewallpaper": {
-"date": "2026-11-10",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.005
 },
@@ -2710,7 +2710,7 @@
 "habit": 0.005
 },
 "com.asianmobile.emojikeyboard": {
-"date": "2026-11-18",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.0
 },
@@ -2910,9 +2910,9 @@
 "habit": 0.095
 },
 "app.ninjavpn.android": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
-"habit": 0.02
+"habit": 0.015
 },
 "com.cleaner.rez.cleantotal": {
 "date": "2026-11-17",
@@ -3015,17 +3015,17 @@
 "habit": 0.02
 },
 "brokenscreen.prank.on.touch.crackscreen": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.0
 },
 "com.mini1derworld.shark.empire": {
-"date": "2026-12-05",
-"n": 11,
+"date": "2026-12-12",
+"n": 17,
 "habit": 0.0
 },
 "com.planetarynetmeter.speedapp": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.0
 },
@@ -3235,14 +3235,14 @@
 "habit": 0.0
 },
 "com.iApp.ar.drawing.traceanything": {
-"date": "2026-12-05",
+"date": "2026-12-12",
 "n": 200,
 "habit": 0.01
 },
 "com.pointaway.gp": {
-"date": "2026-12-05",
-"n": 114,
-"habit": 0.0
+"date": "2026-12-12",
+"n": 151,
+"habit": 0.0066
 },
 "com.sh.mini.antistress.relaxing.games": {
 "date": "2026-11-28",
@@ -3450,8 +3450,8 @@
 "habit": 0.015
 },
 "com.asianmobile.paintbynumber": {
-"date": "2026-12-05",
-"n": 2,
+"date": "2026-12-12",
+"n": 4,
 "habit": 0.0
 },
 "com.cricut.designspace": {
@@ -3470,8 +3470,8 @@
 "habit": null
 },
 "com.ringtonestudio.wallpaper": {
-"date": "2026-12-05",
-"n": 15,
+"date": "2026-12-12",
+"n": 18,
 "habit": 0.0
 },
 "color.queue.shooter": {
@@ -3622,6 +3622,41 @@
 "sticker.io": {
 "date": "2026-12-11",
 "n": 6,
+"habit": 0.0
+},
+"app.artworkout.learn.how.to.draw": {
+"date": "2026-12-12",
+"n": 200,
+"habit": 0.045
+},
+"com.ai.photo.generator.image.magic.editor": {
+"date": "2026-12-12",
+"n": 31,
+"habit": 0.0
+},
+"com.anthropic.aibo": {
+"date": "2026-12-12",
+"n": 36,
+"habit": 0.0
+},
+"com.blaze.cleaner.clean.storage": {
+"date": "2026-12-12",
+"n": 200,
+"habit": 0.0
+},
+"com.megit.mirror.lauk": {
+"date": "2026-12-12",
+"n": 9,
+"habit": 0.0
+},
+"com.paper.learn.origami3d": {
+"date": "2026-12-12",
+"n": 95,
+"habit": 0.0
+},
+"hyper.santa.clause.prank": {
+"date": "2026-12-12",
+"n": 42,
 "habit": 0.0
 }
 }
