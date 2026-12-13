@@ -1,4 +1,4 @@
-# Thị trường ngách — top 10 app mỗi nhóm × Top Free 200 của 8 nước (2026-12-12)
+# Thị trường ngách — top 10 app mỗi nhóm × Top Free 200 của 8 nước (2026-12-13)
 
 Điểm 0-100: Cầu ×1, Toàn cầu ×1, App thắng ×2, Thói quen ×2, IAA ×1 (xem docstring scripts/market.py).
 `Lịch sử` = số ngày ngắn nhất dùng để tính tăng trưởng trong nhóm: < 7 thì cột Cầu là TB vòng đời (installs ÷ tuổi), từ 7 ngày là tăng installs/ngày thật (tối đa 30 ngày).
@@ -8,51 +8,51 @@
 
 | # | Nhóm | Điểm | Cầu: median DL/ngày/app | Lịch sử | Số nước TB | App thắng | % review thói quen | % ads | % app <2 năm | Rating | Top 3 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Puzzle/Merge games | 69.0 | 52,009 | 8 | 6.2 | 6/10 | 1.0% | 100% | 60% | 4.67 | Frost Valley™: Merge & Story (94k), AppLock Pro: Lock & Block Ap (68k), Royal Smash! - Physics Puzzl (62k) |
-| 2 | Mini/ASMR games | 65.7 | 119,856 | 16 | 7.8 | 5/10 | 0.2% | 100% | 50% | 4.49 | Relax Mini Games (217k), MemeMix Challenge: Funny Par (149k), Super Fun Mini Games (149k) |
-| 3 | Drawing/Trace | 65.4 | 31,577 | 0 | 7.9 | 5/10 | 1.2% | 80% | 50% | 4.53 | Draw Anime - AR Tracing App (103k), Artmate: Drawing Together (91k), Artrace: AR Easy Draw & Sket (84k) |
-| 4 | Widget/Icon/Theme | 64.6 | 50,463 | 8 | 7.8 | 4/10 | 0.5% | 100% | 40% | 4.62 | Theme, Widget & Icon changer (88k), iControl: Easy Widgets Theme (71k), Color Widgets, Theme: iWidge (61k) |
-| 5 | Voice changer/Talking | 61.3 | 97,770 | 30 | 7.1 | 1/10 | 2.0% | 100% | 20% | 4.30 | My Talking Tom 2: Pet Game (281k), My Talking Tom (168k), My Talking Angela 2 (168k) |
-| 6 | Launcher | 60.7 | 30,708 | 1 | 7.3 | 8/10 | 0.5% | 80% | 80% | 4.66 | Run & Twerk Launcher (73k), Shark Empire Launcher (42k), Bend Rush Launcher (42k) |
-| 7 | Keyboard | 60.2 | 31,635 | 30 | 7.1 | 6/10 | 0.2% | 100% | 60% | 4.44 | Learn Piano - Real Keyboard (46k), ORG Music Keyboard Simulator (45k), Facemoji AI Emoji Keyboard (43k) |
-| 8 | Music player | 59.3 | 40,080 | 30 | 8.0 | 1/10 | 2.2% | 90% | 10% | 4.62 | Lark Player:Music Player & M (238k), Music Player & MP3 - DDMusic (137k), Music Player & MP3 Player (59k) |
-| 9 | Screen record/Mirror | 58.8 | 47,347 | 0 | 7.4 | 3/10 | 1.0% | 90% | 30% | 4.45 | Spotify: Music and Podcasts (1218k), Amazon Music: Songs & Podcas (137k), AI Mirror: Screen Mirroring  (99k) |
-| 10 | Camera/Beauty filter | 55.8 | 30,025 | 30 | 7.5 | 3/10 | 1.0% | 90% | 30% | 4.66 | Mini Dress Up & Beauty Games (69k), HD Camera for Android: 4K Ca (58k), Timestamp Camera (55k) |
-| 11 | Collage/Photo edit | 53.8 | 32,550 | 0 | 7.5 | 2/10 | 1.5% | 70% | 20% | 4.50 | CapCut - Video Editor (1172k), Lightroom Photo Editor & Vid (77k), Wink: Video Enhancer & Edito (66k) |
-| 12 | Wallpaper | 53.6 | 27,776 | 7 | 7.3 | 6/10 | 0.2% | 90% | 70% | 4.48 | Emoji Love Wallpaper WAStick (141k), Zedge™ Wallpapers & Ringtone (103k), Phone Ringtones & HD Wallpap (96k) |
-| 13 | Battery/Charging | 52.2 | 19,833 | 12 | 6.6 | 9/10 | 0.0% | 100% | 90% | 4.33 | Emoji Battery Widget & Icons (34k), Emoji Battery: Icons & Pets (25k), Emoji Battery: Status Bar DI (24k) |
-| 14 | Gallery/Album | 51.4 | 15,219 | 30 | 6.2 | 3/10 | 1.8% | 90% | 40% | 4.50 | Gallery (1082k), Galleryit - Photo Vault, Alb (35k), Gallery (20k) |
-| 15 | Video edit/Status | 51.4 | 92,298 | 1 | 6.8 | 1/10 | 3.0% | 70% | 40% | 4.70 | Edits: Video Editor (327k), Video Editor & Maker - InSho (277k), VN: Photo & Video Editor (196k) |
-| 16 | AI chat/Avatar | 50.5 | 78,985 | 17 | 7.1 | 0/10 | 4.5% | 70% | 10% | 4.53 | ChatGPT (2405k), Open Chat - AI bot app (230k), Crunchyroll: Anime Streaming (118k) |
-| 17 | Lock screen | 49.5 | 25,218 | 1 | 5.8 | 8/10 | 0.0% | 100% | 100% | 4.62 | Voice Lock Screen: AI Unlock (141k), FidgetPop - Lock Screen Toys (71k), Calculator: App Hider & Lock (47k) |
-| 18 | Ringtone/Sound | 45.3 | 15,057 | 19 | 7.1 | 2/10 | 0.5% | 100% | 20% | 4.69 | SoundCloud: Discover Music (68k), Volume Booster - Sound Boost (64k), Ringtones for Android Phone (44k) |
-| 19 | Music making | 44.5 | 30,383 | 30 | 6.9 | 2/10 | 0.8% | 90% | 20% | 4.61 | AI Hit Music Maker (49k), Piano Cat: Music Games (49k), Perfect Piano (48k) |
-| 20 | Prank | 44.5 | 23,148 | 0 | 5.3 | 6/10 | 0.0% | 100% | 60% | 4.17 | Funny Prank Sounds: Fart, Ho (76k), Santa Prank Video Call & Cha (59k), Haircut Prank - Hair Clipper (40k) |
-| 21 | Craft/Origami | 42.3 | 12,221 | 0 | 5.6 | 4/10 | 0.2% | 100% | 60% | 4.17 | Clicker DIY: ASMR Charm Mast (89k), Origami World: Learn & Play (35k), Craft Parkour: Survival 3D (31k) |
-| 22 | Find phone/Clap | 37.4 | 11,929 | 4 | 3.5 | 1/4 | 1.0% | 100% | 25% | 4.43 | Clap to Find My Phone: Whist (76k), Familonet: GPS Find My Phone (15k), Find Your Phone by Clap (9k) |
-| 23 | Palm/Tarot | 35.7 | 5,435 | 2 | 3.3 | 5/10 | 0.0% | 100% | 80% | 4.63 | AI Palm Reading (128k), Astrology: Palm Reader & Tar (64k), AI Horoscope & Tarot (11k) |
-| 24 | Sticker/Emoji | 32.4 | 4,680 | 1 | 5.0 | 2/10 | 0.2% | 100% | 40% | 4.23 | Sticker Maker & Funny Emoji (32k), Emoji Maker: DIY Emoji Merge (17k), StickTok - animation sticker (16k) |
-| 25 | Coloring | 28.0 | 3,199 | 1 | 6.0 | 2/10 | 0.0% | 100% | 80% | 4.43 | Satisfying Coloring (97k), Paint by Number: Coloring Ga (49k), Jewel Coloring (25k) |
-| 26 | Font | 6.9 | 860 | 30 | 2.2 | 0/9 | 0.0% | 78% | 44% | 4.53 | Letter Fonts - Stylish Text (19k), ArtFonts: Stylish Text (11k), Copy & Paste fonts to IG Sto (1k) |
-| 27 | AI video/photo gen | loại: phụ thuộc API, chi phí server | 54,939 | 1 | 8.0 | 4/10 | 3.5% | 70% | 50% | 4.52 | Canva: AI Photo & Video Edit (375k), Picsart AI Photo Editor, Vid (189k), Kling AI: AI Image&Video Mak (80k) |
-| 28 | Cleaner/Storage | loại: chính sách Play | 51,749 | 0 | 6.8 | 5/10 | 0.0% | 80% | 60% | 4.43 | Clean Up Phone Storage: Clea (109k), Speaker Cleaner Volume Boost (90k), Cleanup: Phone Storage Clean (80k) |
-| 29 | Earn money | loại: chính sách Play (reward/finance) | 20,739 | 16 | 5.3 | 4/10 | 3.8% | 60% | 60% | 4.44 | ReelEarn: Watch & Cash (177k), Playout: Earn Money (94k), EarnShorts :Win Real Money (50k) |
-| 30 | GPS/Location | loại: quyền vị trí nhạy cảm | 31,966 | 1 | 5.2 | 4/10 | 0.8% | 90% | 60% | 4.14 | GPS Map Camera - Job Timesta (113k), Life360: Family Safety & GPS (98k), SafeNest — Family GPS (81k) |
-| 31 | Scanner/QR | loại: UA đắt, chính sách | 174,969 | 30 | 7.6 | 1/10 | 2.2% | 100% | 10% | 4.53 | WPS Office-PDF, Word, Sheet (270k), PDF Reader - Easy PDF (262k), QR & Barcode Scanner (242k) |
-| 32 | Short drama | loại: bản quyền nội dung | 173,310 | 15 | 6.8 | 2/10 | 3.8% | 90% | 30% | 4.57 | ReelShort - Stream Drama & T (478k), DramaBox - Stream Drama Shor (351k), PineDrama - Short Dramas (308k) |
-| 33 | VPN | loại: chính sách Play | 59,262 | 6 | 5.2 | 3/10 | 1.5% | 70% | 30% | 4.63 | Proton VPN: Secure & Fast VP (199k), VPN - Super Unlimited Proxy (190k), Turbo VPN - Secure VPN Proxy (158k) |
+| 1 | Drawing/Trace | 68.4 | 32,544 | 1 | 7.8 | 6/10 | 1.2% | 80% | 60% | 4.49 | Draw Anime - AR Tracing App (103k), Artmate: Drawing Together (91k), Artrace: AR Easy Draw & Sket (86k) |
+| 2 | Puzzle/Merge games | 68.4 | 53,483 | 9 | 6.4 | 6/10 | 1.0% | 100% | 60% | 4.67 | Frost Valley™: Merge & Story (91k), Royal Smash! - Physics Puzzl (64k), AppLock Pro: Lock & Block Ap (60k) |
+| 3 | Widget/Icon/Theme | 66.2 | 50,361 | 9 | 7.6 | 5/10 | 0.8% | 100% | 50% | 4.63 | Theme, Widget & Icon changer (91k), iControl: Easy Widgets Theme (67k), Color Widgets, Theme: iWidge (61k) |
+| 4 | Mini/ASMR games | 65.1 | 119,856 | 17 | 7.9 | 5/10 | 0.2% | 100% | 50% | 4.51 | Relax Mini Games (222k), Mini Challenges: Calm Games (149k), Super Fun Mini Games (146k) |
+| 5 | Voice changer/Talking | 61.3 | 98,372 | 30 | 7.1 | 1/10 | 2.0% | 100% | 20% | 4.30 | My Talking Tom 2: Pet Game (274k), My Talking Tom (172k), My Talking Tom Friends (166k) |
+| 6 | Music player | 59.6 | 39,517 | 30 | 8.0 | 1/10 | 2.2% | 90% | 10% | 4.62 | Lark Player:Music Player & M (246k), Music Player & MP3 - DDMusic (147k), Music Player & MP3 Player (61k) |
+| 7 | Keyboard | 59.1 | 32,474 | 30 | 7.2 | 6/10 | 0.2% | 100% | 60% | 4.43 | ORG Music Keyboard Simulator (48k), Learn Piano - Real Keyboard (45k), Facemoji AI Emoji Keyboard (43k) |
+| 8 | Screen record/Mirror | 58.0 | 47,254 | 1 | 7.4 | 3/10 | 1.0% | 90% | 30% | 4.41 | Spotify: Music and Podcasts (1261k), Amazon Music: Songs & Podcas (146k), AI Mirror: Screen Mirroring  (99k) |
+| 9 | Launcher | 57.4 | 30,540 | 2 | 7.3 | 8/10 | 0.5% | 80% | 80% | 4.67 | Run & Twerk Launcher (71k), Rolling Icon: Live Launcher (41k), Bend Rush Launcher (41k) |
+| 10 | Camera/Beauty filter | 54.9 | 30,232 | 30 | 7.5 | 3/10 | 1.0% | 90% | 30% | 4.65 | Mini Dress Up & Beauty Games (69k), HD Camera for Android: 4K Ca (62k), Timestamp Camera (56k) |
+| 11 | Collage/Photo edit | 53.8 | 35,037 | 30 | 7.5 | 2/10 | 1.5% | 70% | 20% | 4.47 | CapCut - Video Editor (1214k), Lightroom Photo Editor & Vid (78k), Wink: Video Enhancer & Edito (68k) |
+| 12 | Lock screen | 53.3 | 33,613 | 2 | 5.6 | 9/10 | 0.0% | 100% | 100% | 4.62 | Voice Lock Screen: AI Unlock (125k), FidgetPop - Lock Screen Toys (76k), Trusted Call & SMS, Blocker (51k) |
+| 13 | Gallery/Album | 53.0 | 15,689 | 30 | 6.2 | 4/10 | 1.8% | 90% | 40% | 4.54 | Gallery (1117k), Galleryit - Photo Vault, Alb (37k), Gallery (21k) |
+| 14 | Battery/Charging | 51.9 | 19,517 | 13 | 6.7 | 9/10 | 0.0% | 100% | 90% | 4.33 | Emoji Battery Widget & Icons (33k), Emoji Battery & Shimeji Pet (25k), Emoji Battery: Status Bar DI (24k) |
+| 15 | AI chat/Avatar | 51.4 | 81,540 | 18 | 7.2 | 0/10 | 4.5% | 70% | 10% | 4.53 | ChatGPT (2480k), Open Chat - AI bot app (230k), Crunchyroll: Anime Streaming (121k) |
+| 16 | Video edit/Status | 51.4 | 91,861 | 18 | 6.7 | 1/10 | 3.0% | 70% | 30% | 4.70 | Edits: Video Editor (340k), Video Editor & Maker - InSho (277k), VN: Photo & Video Editor (203k) |
+| 17 | Wallpaper | 51.4 | 27,978 | 8 | 7.2 | 6/10 | 0.2% | 90% | 70% | 4.48 | Emoji Love Wallpaper WAStick (141k), Phone Ringtones & HD Wallpap (107k), Zedge™ Wallpapers & Ringtone (106k) |
+| 18 | Ringtone/Sound | 43.7 | 18,255 | 17 | 7.0 | 2/10 | 1.0% | 90% | 20% | 4.69 | SoundCloud: Discover Music (68k), Volume Booster - Sound Boost (59k), Ringtones for Android Phone (44k) |
+| 19 | Coloring | 42.6 | 3,564 | 2 | 6.0 | 2/10 | 1.0% | 100% | 60% | 4.56 | Satisfying Coloring (99k), Paint by Number: Coloring Ga (46k), Color Pop - Fun Coloring Gam (31k) |
+| 20 | Music making | 40.4 | 29,043 | 30 | 6.7 | 2/10 | 0.8% | 90% | 20% | 4.61 | Piano Cat: Music Games (50k), Perfect Piano (49k), Beat Maker Pro - DJ Drum Pad (47k) |
+| 21 | Prank | 39.8 | 23,900 | 1 | 5.5 | 5/10 | 0.0% | 100% | 50% | 4.18 | Funny Prank Sounds: Fart, Ho (79k), Santa Prank Video Call & Cha (59k), Haircut Prank - Hair Clipper (43k) |
+| 22 | Craft/Origami | 38.5 | 9,844 | 1 | 5.6 | 3/10 | 0.2% | 100% | 60% | 4.18 | Clicker DIY: ASMR Charm Mast (89k), Origami World: Learn & Play (33k), MCPEDL for Minecraft (27k) |
+| 23 | Find phone/Clap | 37.1 | 12,289 | 5 | 3.8 | 1/4 | 1.0% | 100% | 25% | 4.43 | Clap to Find My Phone: Whist (77k), Familonet: GPS Find My Phone (16k), Find Your Phone by Clap (9k) |
+| 24 | Palm/Tarot | 34.9 | 4,954 | 0 | 3.3 | 5/10 | 0.0% | 100% | 80% | 4.64 | AI Palm Reading (128k), Astrology: Palm Reader & Tar (64k), AI Horoscope & Tarot (11k) |
+| 25 | Sticker/Emoji | 31.6 | 4,828 | 2 | 5.0 | 2/10 | 0.2% | 100% | 40% | 4.35 | Sticker Maker & Funny Emoji (31k), Emoji Maker: DIY Emoji Merge (17k), StickTok - animation sticker (16k) |
+| 26 | Font | 6.9 | 872 | 28 | 1.9 | 0/10 | 0.0% | 80% | 40% | 4.51 | Letter Fonts - Stylish Text (19k), ArtFonts: Stylish Text (11k), Font Installer - Change Font (3k) |
+| 27 | AI video/photo gen | loại: phụ thuộc API, chi phí server | 55,861 | 2 | 8.0 | 4/10 | 3.5% | 70% | 50% | 4.54 | Canva: AI Photo & Video Edit (376k), Picsart AI Photo Editor, Vid (189k), Kling AI: AI Image&Video Mak (80k) |
+| 28 | Cleaner/Storage | loại: chính sách Play | 51,396 | 1 | 6.8 | 5/10 | 0.0% | 80% | 60% | 4.43 | Clean Up Phone Storage: Clea (105k), Speaker Cleaner Volume Boost (83k), Phone Cleaner - AI Cleaner (80k) |
+| 29 | Earn money | loại: chính sách Play (reward/finance) | 20,366 | 17 | 5.3 | 4/10 | 3.8% | 60% | 60% | 4.45 | ReelEarn: Watch & Cash (177k), Playout: Earn Money (94k), EarnShorts :Win Real Money (51k) |
+| 30 | GPS/Location | loại: quyền vị trí nhạy cảm | 34,232 | 2 | 5.1 | 6/10 | 0.2% | 90% | 70% | 4.00 | GPS Map Camera - Job Timesta (116k), Life360: Family Safety & GPS (102k), SafeNest — Family GPS (87k) |
+| 31 | Scanner/QR | loại: UA đắt, chính sách | 174,721 | 30 | 7.6 | 1/10 | 1.5% | 100% | 10% | 4.44 | WPS Office-PDF, Word, Sheet (271k), PDF Reader - Easy PDF (250k), QR & Barcode Scanner (249k) |
+| 32 | Short drama | loại: bản quyền nội dung | 212,124 | 0 | 6.8 | 2/10 | 3.8% | 90% | 30% | 4.54 | ReelShort - Stream Drama & T (448k), DramaBox - Stream Drama Shor (326k), PineDrama - Short Dramas (309k) |
+| 33 | VPN | loại: chính sách Play | 56,358 | 7 | 5.4 | 2/10 | 2.2% | 60% | 20% | 4.62 | Proton VPN: Secure & Fast VP (193k), VPN - Super Unlimited Proxy (185k), Turbo VPN - Secure VPN Proxy (169k) |
 
 ## Category
 
 | # | Nhóm | Điểm | Cầu: median DL/ngày/app | Lịch sử | Số nước TB | App thắng | % review thói quen | % ads | % app <2 năm | Rating | Top 3 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | PRODUCTIVITY | 58.6 | 310,995 | 0 | 8.0 | 0/10 | 6.0% | 20% | 10% | 4.67 | Google Gemini (5465k), ChatGPT (2405k), Claude by Anthropic (477k) |
-| 2 | GAME_CASUAL | 55.0 | 170,906 | 8 | 7.9 | 3/10 | 0.5% | 100% | 30% | 4.58 | Candy Crush Saga (590k), Bus Fever Party! (348k), My Talking Tom 2: Pet Game (281k) |
-| 3 | LIFESTYLE | 55.0 | 77,380 | 30 | 7.4 | 3/10 | 4.8% | 60% | 30% | 4.41 | Google Home (1006k), Pinterest (660k), AI Palm Reading (128k) |
-| 4 | ART_AND_DESIGN | 54.3 | 85,640 | 30 | 8.0 | 3/10 | 2.2% | 60% | 50% | 4.48 | Canva: AI Photo & Video Edit (375k), Google Flow (218k), Draw Anime - AR Tracing App (103k) |
-| 5 | MUSIC_AND_AUDIO | 54.3 | 104,373 | 30 | 8.0 | 0/10 | 4.0% | 80% | 0% | 4.55 | YouTube Music (4486k), Spotify: Music and Podcasts (1218k), StarMaker: Sing Karaoke Song (207k) |
-| 6 | ENTERTAINMENT | 53.6 | 290,198 | 8 | 7.2 | 1/10 | 3.2% | 80% | 20% | 4.61 | Netflix (814k), ReelShort - Stream Drama & T (478k), DramaBox - Stream Drama Shor (351k) |
-| 7 | PHOTOGRAPHY | 47.1 | 70,158 | 30 | 8.0 | 0/10 | 5.5% | 50% | 0% | 4.49 | Google Photos (5383k), Gallery (1082k), Video Editor & Maker - InSho (277k) |
-| 8 | PERSONALIZATION | 43.6 | 43,439 | 30 | 7.8 | 6/10 | 0.0% | 80% | 70% | 4.59 | Emoji Love Wallpaper WAStick (141k), Clap to Find My Phone: Whist (76k), iControl: Easy Widgets Theme (71k) |
-| 9 | TOOLS | 40.7 | 216,923 | 11 | 7.9 | 1/10 | 2.0% | 30% | 20% | 4.31 | Samsung Smart Switch Mobile (2121k), Google’s Find Hub (1702k), Google Translate (279k) |
-| 10 | VIDEO_PLAYERS | 37.9 | 103,205 | 30 | 7.9 | 0/10 | 2.5% | 60% | 10% | 4.26 | YouTube (7580k), CapCut - Video Editor (1172k), Edits: Video Editor (327k) |
+| 1 | ENTERTAINMENT | 56.4 | 269,449 | 0 | 7.3 | 2/10 | 2.5% | 90% | 20% | 4.58 | Netflix (843k), ReelShort - Stream Drama & T (448k), DramaBox - Stream Drama Shor (326k) |
+| 2 | PRODUCTIVITY | 55.7 | 308,043 | 1 | 8.0 | 0/10 | 6.0% | 20% | 10% | 4.67 | Google Gemini (5463k), ChatGPT (2480k), Claude by Anthropic (479k) |
+| 3 | GAME_CASUAL | 55.0 | 158,064 | 9 | 7.9 | 3/10 | 0.5% | 100% | 30% | 4.59 | Candy Crush Saga (590k), Bus Fever Party! (348k), Relax Mini Games (222k) |
+| 4 | LIFESTYLE | 54.3 | 77,381 | 30 | 7.4 | 2/10 | 6.2% | 50% | 20% | 4.51 | Google Home (1038k), Pinterest (661k), SmartThings (232k) |
+| 5 | ART_AND_DESIGN | 53.6 | 82,808 | 30 | 8.0 | 3/10 | 1.8% | 60% | 40% | 4.47 | Canva: AI Photo & Video Edit (376k), Draw Anime - AR Tracing App (103k), Artmate: Drawing Together (91k) |
+| 6 | MUSIC_AND_AUDIO | 53.6 | 111,977 | 30 | 8.0 | 0/10 | 5.0% | 80% | 0% | 4.47 | YouTube Music (4636k), Spotify: Music and Podcasts (1261k), StarMaker: Sing Karaoke Song (214k) |
+| 7 | PHOTOGRAPHY | 45.0 | 72,159 | 30 | 8.0 | 0/10 | 5.5% | 50% | 0% | 4.50 | Google Photos (5561k), Gallery (1117k), Video Editor & Maker - InSho (277k) |
+| 8 | PERSONALIZATION | 44.3 | 35,324 | 30 | 7.7 | 6/10 | 0.5% | 80% | 70% | 4.52 | Emoji Love Wallpaper WAStick (141k), Clap to Find My Phone: Whist (77k), iControl: Easy Widgets Theme (67k) |
+| 9 | TOOLS | 42.1 | 213,926 | 12 | 7.9 | 1/10 | 2.0% | 30% | 20% | 4.32 | Samsung Smart Switch Mobile (2121k), Google’s Find Hub (1759k), Google Translate (288k) |
+| 10 | VIDEO_PLAYERS | 40.0 | 102,641 | 30 | 7.9 | 0/10 | 2.5% | 60% | 10% | 4.26 | YouTube (7833k), CapCut - Video Editor (1214k), Edits: Video Editor (340k) |

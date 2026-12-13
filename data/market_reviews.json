@@ -170,7 +170,7 @@
 "habit": 0.0
 },
 "com.airnet.birds.ringtones": {
-"date": "2026-12-06",
+"date": "2026-12-13",
 "n": 200,
 "habit": 0.0
 },
@@ -380,7 +380,7 @@
 "habit": 0.0065
 },
 "com.creator.cutecat.emojicat.sticker": {
-"date": "2026-12-06",
+"date": "2026-12-13",
 "n": 200,
 "habit": 0.005
 },
@@ -790,7 +790,7 @@
 "habit": 0.0136
 },
 "com.ltd.trustcall.callerblock.number": {
-"date": "2026-11-18",
+"date": "2026-12-13",
 "n": 200,
 "habit": 0.0
 },
@@ -885,7 +885,7 @@
 "habit": 0.1
 },
 "com.nut.stack.sort.puzzle": {
-"date": "2026-12-06",
+"date": "2026-12-13",
 "n": 200,
 "habit": 0.01
 },
@@ -920,8 +920,8 @@
 "habit": 0.0
 },
 "com.ots.prank.sound": {
-"date": "2026-11-28",
-"n": 33,
+"date": "2026-12-13",
+"n": 35,
 "habit": 0.0
 },
 "com.outfit7.mytalkingangela2": {
@@ -1060,7 +1060,7 @@
 "habit": 0.03
 },
 "com.samsung.android.oneconnect": {
-"date": "2026-12-04",
+"date": "2026-12-13",
 "n": 200,
 "habit": 0.055
 },
@@ -1230,9 +1230,9 @@
 "habit": 0.025
 },
 "com.timewarp.scan.bluelinefiltertiktok.free": {
-"date": "2026-11-16",
+"date": "2026-12-13",
 "n": 200,
-"habit": 0.005
+"habit": 0.01
 },
 "com.tplink.iot": {
 "date": "2026-12-09",
@@ -1245,8 +1245,8 @@
 "habit": 0.02
 },
 "com.trusted.gpstracker": {
-"date": "2026-10-28",
-"n": 121,
+"date": "2026-12-13",
+"n": 156,
 "habit": 0.0
 },
 "com.tt.mini.girly.games": {
@@ -1485,9 +1485,9 @@
 "habit": 0.065
 },
 "me.zepeto.main": {
-"date": "2026-12-06",
+"date": "2026-12-13",
 "n": 200,
-"habit": 0.055
+"habit": 0.065
 },
 "meet.kamalkonnect": {
 "date": "2026-10-28",
@@ -1730,7 +1730,7 @@
 "habit": 0.18
 },
 "equalizer.bassbooster.volumebooster.soundeffect": {
-"date": "2026-12-06",
+"date": "2026-12-13",
 "n": 200,
 "habit": 0.005
 },
@@ -2080,9 +2080,9 @@
 "habit": 0.005
 },
 "com.draw.drawing.paint.painting.classic.pixel.art": {
-"date": "2026-11-23",
-"n": 197,
-"habit": 0.0051
+"date": "2026-12-13",
+"n": 200,
+"habit": 0.005
 },
 "com.fatr.global": {
 "date": "2026-12-05",
@@ -2100,7 +2100,7 @@
 "habit": 0.06
 },
 "com.mwm.procolor": {
-"date": "2026-12-05",
+"date": "2026-12-13",
 "n": 200,
 "habit": 0.01
 },
@@ -2310,8 +2310,8 @@
 "habit": 0.005
 },
 "com.charginganimation.batteryanimation.batterycharger": {
-"date": "2026-12-06",
-"n": 114,
+"date": "2026-12-13",
+"n": 118,
 "habit": 0.0
 },
 "com.dramavibe.stream": {
@@ -2400,9 +2400,9 @@
 "habit": 0.01
 },
 "com.sensemobile.action": {
-"date": "2026-11-03",
+"date": "2026-12-13",
 "n": 200,
-"habit": 0.005
+"habit": 0.015
 },
 "com.vksoft.iosemojis.keyboard": {
 "date": "2026-11-29",
@@ -2435,7 +2435,7 @@
 "habit": 0.0
 },
 "com.musicplayer.player.mp3mp4avi.media": {
-"date": "2026-12-06",
+"date": "2026-12-13",
 "n": 200,
 "habit": 0.005
 },
@@ -2490,9 +2490,9 @@
 "habit": 0.12
 },
 "pampam.ibf2": {
-"date": "2026-11-15",
+"date": "2026-12-13",
 "n": 200,
-"habit": 0.01
+"habit": 0.03
 },
 "com.azmobile.ardrawing": {
 "date": "2026-11-06",
@@ -2700,7 +2700,7 @@
 "habit": 0.005
 },
 "moe.shizuku.privileged.api": {
-"date": "2026-12-06",
+"date": "2026-12-13",
 "n": 200,
 "habit": 0.02
 },
@@ -2870,8 +2870,8 @@
 "habit": 0.015
 },
 "com.mitra.fontchanger.fonts.emojis": {
-"date": "2026-12-04",
-"n": 143,
+"date": "2026-12-13",
+"n": 147,
 "habit": 0.0
 },
 "hahascreen.brokenscreenprank.brokenphonescreen": {
@@ -3195,9 +3195,9 @@
 "habit": 0.0
 },
 "com.oceanwing.soundcore": {
-"date": "2026-12-04",
+"date": "2026-12-13",
 "n": 200,
-"habit": 0.01
+"habit": 0.02
 },
 "com.stickers.stickermaker.aistickerapp": {
 "date": "2026-12-11",
@@ -3265,8 +3265,8 @@
 "habit": 0.0
 },
 "com.swiftclean.storage": {
-"date": "2026-12-06",
-"n": 9,
+"date": "2026-12-13",
+"n": 11,
 "habit": 0.0
 },
 "com.tie.imagerator": {
@@ -3480,12 +3480,12 @@
 "habit": 0.005
 },
 "com.aloha.browser": {
-"date": "2026-12-06",
+"date": "2026-12-13",
 "n": 200,
-"habit": 0.06
+"habit": 0.055
 },
 "com.diamond.painting.art.craft.color.coloring.by.number": {
-"date": "2026-12-06",
+"date": "2026-12-13",
 "n": 37,
 "habit": 0.0
 },
@@ -3658,5 +3658,20 @@
 "date": "2026-12-12",
 "n": 42,
 "habit": 0.0
+},
+"com.camera.filter.finger.handtracking": {
+"date": "2026-12-13",
+"n": 200,
+"habit": 0.0
+},
+"com.drama.short.lovereels": {
+"date": "2026-12-13",
+"n": 104,
+"habit": 0.0
+},
+"com.logismartdeals.sors": {
+"date": "2026-12-13",
+"n": 0,
+"habit": null
 }
 }
