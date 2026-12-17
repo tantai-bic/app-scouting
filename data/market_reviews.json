@@ -140,9 +140,9 @@
 "habit": 0.05
 },
 "com.adobe.psmobile": {
-"date": "2026-11-18",
+"date": "2026-12-17",
 "n": 200,
-"habit": 0.065
+"habit": 0.06
 },
 "com.adobe.spark.post": {
 "date": "2026-12-09",
@@ -445,9 +445,9 @@
 "habit": 0.02
 },
 "com.dubox.drive": {
-"date": "2026-11-25",
+"date": "2026-12-17",
 "n": 200,
-"habit": 0.02
+"habit": 0.025
 },
 "com.dywx.larkplayer": {
 "date": "2026-12-16",
@@ -625,7 +625,7 @@
 "habit": 0.045
 },
 "com.google.android.apps.translate": {
-"date": "2026-12-09",
+"date": "2026-12-17",
 "n": 200,
 "habit": 0.095
 },
@@ -1380,7 +1380,7 @@
 "habit": 0.02
 },
 "filmcamera.vintagecamera.digitalcamera.retrocamera": {
-"date": "2026-12-10",
+"date": "2026-12-17",
 "n": 200,
 "habit": 0.0
 },
@@ -1625,7 +1625,7 @@
 "habit": 0.01
 },
 "recorder.screenrecorder.videoeditor": {
-"date": "2026-12-09",
+"date": "2026-12-17",
 "n": 200,
 "habit": 0.02
 },
@@ -1635,7 +1635,7 @@
 "habit": 0.005
 },
 "ringtone.maker.mp3.cutter.audio": {
-"date": "2026-12-09",
+"date": "2026-12-17",
 "n": 200,
 "habit": 0.02
 },
@@ -2125,7 +2125,7 @@
 "habit": 0.02
 },
 "com.quvideo.xiaoying": {
-"date": "2026-11-29",
+"date": "2026-12-17",
 "n": 200,
 "habit": 0.075
 },
@@ -2375,8 +2375,8 @@
 "habit": 0.0
 },
 "com.ai.aiphoto.aivideo.creator.generator": {
-"date": "2026-12-10",
-"n": 95,
+"date": "2026-12-17",
+"n": 104,
 "habit": 0.0
 },
 "com.fc.live.idol.prank.video.call.chat.phone.fun": {
@@ -2970,7 +2970,7 @@
 "habit": 0.015
 },
 "com.astrotech.aipalmistry.palmreader.app": {
-"date": "2026-12-04",
+"date": "2026-12-17",
 "n": 43,
 "habit": 0.0
 },
@@ -3245,7 +3245,7 @@
 "habit": 0.0066
 },
 "com.sh.mini.antistress.relaxing.games": {
-"date": "2026-11-28",
+"date": "2026-12-17",
 "n": 200,
 "habit": 0.005
 },
@@ -3575,8 +3575,8 @@
 "habit": 0.0
 },
 "com.aipalmistry.scan.fortune.app": {
-"date": "2026-12-10",
-"n": 1,
+"date": "2026-12-17",
+"n": 6,
 "habit": 0.0
 },
 "com.gps.map.camera.photo.pkv": {
@@ -3728,5 +3728,25 @@
 "date": "2026-12-16",
 "n": 200,
 "habit": 0.02
+},
+"ball.voxel.color.blast.cube.stacking.spatial": {
+"date": "2026-12-17",
+"n": 190,
+"habit": 0.0263
+},
+"com.hmdapp.findmyphone.claptofind": {
+"date": "2026-12-17",
+"n": 0,
+"habit": null
+},
+"net.stickero.app": {
+"date": "2026-12-17",
+"n": 2,
+"habit": 0.0
+},
+"zipperlock.wallpaper.lockscreen.customize": {
+"date": "2026-12-17",
+"n": 0,
+"habit": null
 }
 }
