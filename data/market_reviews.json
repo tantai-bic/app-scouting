@@ -170,7 +170,7 @@
 "habit": 0.0
 },
 "com.airnet.birds.ringtones": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
 "habit": 0.0
 },
@@ -380,7 +380,7 @@
 "habit": 0.0064
 },
 "com.creator.cutecat.emojicat.sticker": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
 "habit": 0.005
 },
@@ -885,9 +885,9 @@
 "habit": 0.1
 },
 "com.nut.stack.sort.puzzle": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
-"habit": 0.01
+"habit": 0.005
 },
 "com.oakever.zencolor": {
 "date": "2026-12-02",
@@ -1060,9 +1060,9 @@
 "habit": 0.03
 },
 "com.samsung.android.oneconnect": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
-"habit": 0.055
+"habit": 0.045
 },
 "com.scannerreader.qrcode.creatorfree": {
 "date": "2026-10-28",
@@ -1230,7 +1230,7 @@
 "habit": 0.025
 },
 "com.timewarp.scan.bluelinefiltertiktok.free": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
 "habit": 0.01
 },
@@ -1485,9 +1485,9 @@
 "habit": 0.065
 },
 "me.zepeto.main": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
-"habit": 0.065
+"habit": 0.075
 },
 "meet.kamalkonnect": {
 "date": "2026-10-28",
@@ -1730,7 +1730,7 @@
 "habit": 0.18
 },
 "equalizer.bassbooster.volumebooster.soundeffect": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
 "habit": 0.005
 },
@@ -1930,9 +1930,9 @@
 "habit": 0.115
 },
 "com.paidsurveys.polls": {
-"date": "2026-12-12",
+"date": "2026-12-20",
 "n": 200,
-"habit": 0.065
+"habit": 0.07
 },
 "com.rec.screen": {
 "date": "2026-12-16",
@@ -2040,7 +2040,7 @@
 "habit": 0.015
 },
 "videopalyer.hd.video.music.player": {
-"date": "2026-12-09",
+"date": "2026-12-20",
 "n": 200,
 "habit": 0.005
 },
@@ -2080,7 +2080,7 @@
 "habit": 0.005
 },
 "com.draw.drawing.paint.painting.classic.pixel.art": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
 "habit": 0.005
 },
@@ -2100,7 +2100,7 @@
 "habit": 0.065
 },
 "com.mwm.procolor": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
 "habit": 0.01
 },
@@ -2310,8 +2310,8 @@
 "habit": 0.005
 },
 "com.charginganimation.batteryanimation.batterycharger": {
-"date": "2026-12-13",
-"n": 118,
+"date": "2026-12-20",
+"n": 121,
 "habit": 0.0
 },
 "com.dramavibe.stream": {
@@ -2685,7 +2685,7 @@
 "habit": 0.045
 },
 "com.wallpapers.wallpaper4k.livewallpaper": {
-"date": "2026-12-12",
+"date": "2026-12-20",
 "n": 200,
 "habit": 0.005
 },
@@ -2700,7 +2700,7 @@
 "habit": 0.005
 },
 "moe.shizuku.privileged.api": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
 "habit": 0.02
 },
@@ -2870,7 +2870,7 @@
 "habit": 0.015
 },
 "com.mitra.fontchanger.fonts.emojis": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 147,
 "habit": 0.0
 },
@@ -3195,9 +3195,9 @@
 "habit": 0.0
 },
 "com.oceanwing.soundcore": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
-"habit": 0.02
+"habit": 0.015
 },
 "com.stickers.stickermaker.aistickerapp": {
 "date": "2026-12-11",
@@ -3480,9 +3480,9 @@
 "habit": 0.005
 },
 "com.aloha.browser": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 200,
-"habit": 0.055
+"habit": 0.05
 },
 "com.diamond.painting.art.craft.color.coloring.by.number": {
 "date": "2026-12-13",
@@ -3565,9 +3565,9 @@
 "habit": 0.01
 },
 "com.intellectx.platen": {
-"date": "2026-12-09",
-"n": 25,
-"habit": 0.08
+"date": "2026-12-20",
+"n": 33,
+"habit": 0.0606
 },
 "com.palmisto.palmreader.horoscope.tarot": {
 "date": "2026-12-09",
@@ -3665,12 +3665,12 @@
 "habit": 0.0
 },
 "com.drama.short.lovereels": {
-"date": "2026-12-13",
-"n": 104,
+"date": "2026-12-20",
+"n": 200,
 "habit": 0.0
 },
 "com.logismartdeals.sors": {
-"date": "2026-12-13",
+"date": "2026-12-20",
 "n": 0,
 "habit": null
 },
@@ -3817,6 +3817,26 @@
 "com.yg.fashionqueen": {
 "date": "2026-12-19",
 "n": 127,
+"habit": 0.0
+},
+"com.amazon.dee.app": {
+"date": "2026-12-20",
+"n": 200,
+"habit": 0.105
+},
+"com.mysticker.stickermaker": {
+"date": "2026-12-20",
+"n": 1,
+"habit": 0.0
+},
+"com.orionhoroscope.daily.horoscope": {
+"date": "2026-12-20",
+"n": 200,
+"habit": 0.165
+},
+"com.piano.music.rhythm.tiles.games": {
+"date": "2026-12-20",
+"n": 200,
 "habit": 0.0
 }
 }
