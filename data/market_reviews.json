@@ -45,9 +45,9 @@
 "habit": 0.0
 },
 "app.jumpjumpvpn.jumpjumpvpn": {
-"date": "2026-12-10",
+"date": "2026-12-24",
 "n": 200,
-"habit": 0.01
+"habit": 0.005
 },
 "app.quiet.cleanmanager": {
 "date": "2026-11-07",
@@ -735,9 +735,9 @@
 "habit": 0.0125
 },
 "com.justplay.app": {
-"date": "2026-12-02",
+"date": "2026-12-24",
 "n": 200,
-"habit": 0.065
+"habit": 0.05
 },
 "com.kayac.ball_run": {
 "date": "2026-12-21",
@@ -1200,9 +1200,9 @@
 "habit": 0.04
 },
 "com.symantec.securewifi": {
-"date": "2026-12-11",
+"date": "2026-12-24",
 "n": 200,
-"habit": 0.035
+"habit": 0.03
 },
 "com.tattoo.design.maker.art.editor": {
 "date": "2026-10-28",
@@ -1350,7 +1350,7 @@
 "habit": 0.01
 },
 "com.zipperlock.ziplock.lockscreen": {
-"date": "2026-12-04",
+"date": "2026-12-24",
 "n": 200,
 "habit": 0.01
 },
@@ -1625,9 +1625,9 @@
 "habit": 0.01
 },
 "recorder.screenrecorder.videoeditor": {
-"date": "2026-12-17",
+"date": "2026-12-24",
 "n": 200,
-"habit": 0.02
+"habit": 0.015
 },
 "recorderpro.voicememos.audio": {
 "date": "2026-12-08",
@@ -1635,7 +1635,7 @@
 "habit": 0.005
 },
 "ringtone.maker.mp3.cutter.audio": {
-"date": "2026-12-17",
+"date": "2026-12-24",
 "n": 200,
 "habit": 0.02
 },
@@ -2295,7 +2295,7 @@
 "habit": 0.01
 },
 "dj.music.mixer.sound.effects": {
-"date": "2026-12-02",
+"date": "2026-12-24",
 "n": 200,
 "habit": 0.0
 },
@@ -2970,8 +2970,8 @@
 "habit": 0.015
 },
 "com.astrotech.aipalmistry.palmreader.app": {
-"date": "2026-12-17",
-"n": 43,
+"date": "2026-12-24",
+"n": 44,
 "habit": 0.0
 },
 "com.familytracker.locationmap": {
@@ -3245,7 +3245,7 @@
 "habit": 0.0066
 },
 "com.sh.mini.antistress.relaxing.games": {
-"date": "2026-12-17",
+"date": "2026-12-24",
 "n": 200,
 "habit": 0.005
 },
@@ -3345,8 +3345,8 @@
 "habit": 0.0
 },
 "com.dreamshot.aivideo.aiphoto.generator": {
-"date": "2026-12-09",
-"n": 51,
+"date": "2026-12-24",
+"n": 63,
 "habit": 0.0
 },
 "com.gamesvalley.doctor.tap": {
@@ -3485,8 +3485,8 @@
 "habit": 0.05
 },
 "com.diamond.painting.art.craft.color.coloring.by.number": {
-"date": "2026-12-13",
-"n": 37,
+"date": "2026-12-24",
+"n": 36,
 "habit": 0.0
 },
 "com.fotocampro.hdcamera.photoeditor": {
@@ -3570,8 +3570,8 @@
 "habit": 0.0606
 },
 "com.palmisto.palmreader.horoscope.tarot": {
-"date": "2026-12-09",
-"n": 6,
+"date": "2026-12-24",
+"n": 7,
 "habit": 0.0
 },
 "com.aipalmistry.scan.fortune.app": {
@@ -3730,14 +3730,14 @@
 "habit": 0.02
 },
 "ball.voxel.color.blast.cube.stacking.spatial": {
-"date": "2026-12-17",
-"n": 190,
-"habit": 0.0263
+"date": "2026-12-24",
+"n": 200,
+"habit": 0.025
 },
 "com.hmdapp.findmyphone.claptofind": {
-"date": "2026-12-17",
-"n": 0,
-"habit": null
+"date": "2026-12-24",
+"n": 1,
+"habit": 0.0
 },
 "net.stickero.app": {
 "date": "2026-12-17",
@@ -3958,5 +3958,25 @@
 "date": "2026-12-23",
 "n": 0,
 "habit": null
+},
+"com.aiphoto.aivideo.aiportrait.generatorimage": {
+"date": "2026-12-24",
+"n": 200,
+"habit": 0.0
+},
+"com.cleanloom.com": {
+"date": "2026-12-24",
+"n": 200,
+"habit": 0.0
+},
+"com.themes.neonlovethemekeyboard": {
+"date": "2026-12-24",
+"n": 55,
+"habit": 0.0
+},
+"com.tuya.smart": {
+"date": "2026-12-24",
+"n": 200,
+"habit": 0.05
 }
 }
